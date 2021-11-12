@@ -2,15 +2,11 @@
 
 [Funkcjonariusz](https://funkcjonariusz.com/) to platforma do ukrytej eksfiltracji danych - czyli do **kopiowania danych z czyjegoś komputera lub telefonu na Twoje urządzenie USB.** Najczęściej bez wiedzy i/lub zgody właściciela, w dyskretny sposób.
 
+Z przyczyn technicznych, projekt Funkcjonariusz jest podzielony na 2 osobne **produkty** - współdzielące ten sam [kod źródłowy](https://github.com/drivebadger/drivebadger), ale uruchamiane w inny sposób:
 
+- [Funkcjonariusz](https://github.com/funkcjonariusz/funkcjonariusz/wiki) jest instalowany na Twoim [dysku USB](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) i jest nakładką na [Kali Linuxa](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) (tj. dystrybucję Linuxa służącą do testów bezpieczeństwa IT). Narzędzie to, po uruchomieniu na komputerze ofiary, wykrywa [dyski twarde](https://github.com/drivebadger/drivebadger/wiki/Tested-systems) i inne potencjalne źródła danych, po czym automatycznie zaczyna kopiować z nich dane na Twój dysk USB.
 
-Because of technical limitations, Drive Badger project is split into 2 separate **products**, sharing the same [source code](https://github.com/drivebadger/drivebadger), but run in a different way:
-
-- [Drive Badger](https://github.com/drivebadger/drivebadger/wiki) is installed on [USB drive](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware), and it uses [Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux), which is the distribution of Linux focused around security. It runs directly on the victim computer, detects your external drive as well as [all other drives](https://github.com/drivebadger/drivebadger/wiki/Tested-systems), and exfiltrates data to your USB drive.
-- [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) is installed on [your own computer (Raspberry Pi, laptop, or even desktop computer)](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware), and it uses Debian/Ubuntu/Raspbian Linux - this separate product is meant for data exfiltration from [mobile devices](https://github.com/drivebadger/mobilebadger/wiki/Tested-systems) (Android, iPhone and many others) and USB drives, to either your [USB drive or internal memory card](https://github.com/drivebadger/mobilebadger/wiki/Data-storage).
-
-
-
+- [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki) jest instalowany na [Twoim komputerze](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware) (może to być komputer stacjonarny, laptop, albo nawet Raspberry Pi) i jest nakładką na Debiana, Ubuntu lub Raspbiana. Przygotowany w ten sposób komputer rozpoznaje podłączane [urządzenia mobilne](https://github.com/drivebadger/mobilebadger/wiki/Tested-systems) (Android, iPhone i inne), oraz dyski USB - po czym automatycznie zaczyna kopiować z nich dane [na Twój dysk USB albo na wewnętrzną kartę pamięci](https://github.com/drivebadger/mobilebadger/wiki/Data-storage).
 
 # Funkcjonariusz vs Drive Badger
 
