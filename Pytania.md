@@ -32,7 +32,7 @@ Natomiast **Funkcjonariusz robi to wszystko lepiej**, kładąc bardzo duży naci
 
 Celem, dla którego został stworzony Funkcjonariusz, jest **drastyczne obniżenie kosztów i progu wejścia dla eksfiltracji danych**, umożliwiając samodzielną realizację takich operacji zwykłym funkcjonariuszom, nie posiadającym wykształcenia IT.
 
-## Przecież CBA kupiło Pegasusa. Czy nadal potrzebujemy do czegokolwiek Funkcjonariusza?
+## Przecież CBA kupiło Pegasusa. Więc po co nam Funkcjonariusz?
 
 
 
