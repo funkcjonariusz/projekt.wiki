@@ -14,32 +14,30 @@ Jeśli chcesz przekazać pieniądze, możesz to zrobić [bezpośrednio na tej st
 
 ## Chcesz przekazać sprzęt komputerowy?
 
+Jak się prawdopodobnie zdążyłeś już zorientować, [proces rozruchu](https://github.com/drivebadger/drivebadger/wiki/Understanding-the-boot-process) komputera różni się pomiędzy poszczególnymi producentami, a czasem nawet modelami. Jednym z największych kosztów projektu Funkcjonariusz są zakupy [kolejnych komputerów](https://github.com/drivebadger/drivebadger/wiki/Hardware-compatibility-list), aby móc je przetestować, w razie potrzeby dostosowując projekt do wymysłów producenta, oraz [udokumentować potencjalne problemy](https://github.com/drivebadger/drivebadger/wiki/Troubleshooting) - tak aby Funkcjonariusz był faktycznie przydatny dla funkcjonariuszy różnych służb, a nie tylko dla specjalistów IT.
 
+Jeśli nie możesz lub nie chcesz przekazywać pieniędzy, możesz przekazywać nam sprzęt komputerowy - również ten zużyty i wycofywany z użytku w Twojej firmie.
 
+#### Przede wszystkim potrzebuję...
 
-As you probably already know, computer [boot process](https://github.com/drivebadger/drivebadger/wiki/Understanding-the-attack-phases) differs in various details between vendors. One of the most expensive aspects of maintaining Drive Badger project is to get [more and more computers](https://github.com/drivebadger/drivebadger/wiki/Hardware-compatibility-list) to test and discover those little details and document them [here](https://github.com/drivebadger/drivebadger/wiki/Troubleshooting), so Drive Badger is usable not only for IT professionals.
-
-If you can't or don't want to send money, you can directly donate the computer equipment. Used and refurbished equipment is also welcome.
-
-#### Priority list
-
-One of my priorities is to find out and describe a way to bypass built-in security mechanisms in particular hardware. Because of them, I'm open for donating or even lending the following computers:
+Jednym z moich priorytetów jest znajdywanie i opisywanie sposobów obchodzenia wbudowanych zabezpieczeń w poszczególnych modelach komputerów. Właśnie w tym celu poszukuję (również na zasadzie wypożyczenia, wynajmu itp.) następujących komputerów:
 
 - [Microsoft Surface Pro X for Business](https://www.microsoft.com/en-us/surface/business/surface-pro-x)
 - [Lenovo ThinkCentre M75q Gen 2](https://www.lenovo.com/pl/pl/desktops/thinkcentre/m-series-tiny/ThinkCentre-M75q-Gen-2/p/11TC1MTM7G2)
-- any [M1-based model](https://support.apple.com/en-us/HT211814) of Apple Macbook or Mac Mini
+- dowolnego sprzętu Apple z [procesorem M1](https://support.apple.com/en-us/HT211814) (Macbooka albo Maca Mini)
 
-#### Other equipment
+#### Inny sprzęt
 
-All laptop models except [ones on this list](https://github.com/drivebadger/drivebadger/wiki/Hardware-compatibility-list) are also welcome. Especially **Acer, Asus, Lenovo, Panasonic, Samsung, Sony Vaio and Toshiba**. Power supplies, RAM and hard drives are not required.
+Chętnie przyjmę w zasadzie każdy model laptopa poza [tymi z tej listy](https://github.com/drivebadger/drivebadger/wiki/Hardware-compatibility-list). W szczególności wszystkie modele **Acer, Asus, Lenovo, Panasonic, Samsung, Sony Vaio i Toshiba**. 
 
-#### Address
+Sprzęt nie musi być nowy i może nosić wyraźne oznaki użytkowania, byle jako tako działał. Zasilacze, pamięć RAM i twarde dyski również nie są wymagane.
 
-My postal address is:
+#### Adres
+
+Mój adres to:
 ```
 Tomasz Klim
 Klim Baron Business Solutions Sp. o.o.
 ul. Święty Marcin 29/8
 61-806 Poznań
-POLAND
 ```
