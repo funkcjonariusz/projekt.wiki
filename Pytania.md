@@ -19,24 +19,22 @@ W instrukcjach możesz spotkać się z dwoma nazwami produktów:
 - [Drive Badger](https://github.com/drivebadger/drivebadger/wiki) - polski odpowiednik to po prostu [Funkcjonariusz](https://github.com/funkcjonariusz/funkcjonariusz/wiki)
 - [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) - polski odpowiednik to [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki)
 
+## Po co mi ten cały Funkcjonariusz, skoro mogę zrobić to ręcznie albo prostym skryptem?
+
+To prawda. W przeciwieństwie do wielu ITSEC-owych narzędzi, Funkcjonariusz nie jest narzędziem typu Proof-of-Concept, dostarczającym jakichś przełomowych, eksperymentalnych technik. Wszystko, co Funkcjonariusz robi, może być równie dobrze wykonane ręcznie, krok po kroku.
+
+Natomiast **Funkcjonariusz robi to wszystko lepiej**, kładąc bardzo duży nacisk na:
+
+- **wydajność** - cała operacja jest w pełni zautomatyzowana, a kopiowanie danych oparte jest o ponad 400 unikalnych [reguł wykluczających](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories), które redukują ilość danych do skopiowania średnio o ok. 95%, poprzez ominięcie katalogów i plików o niskiej wartości (np. wewnętrznych podkatalogów systemowych Windows) - dzięki temu cała operacja trwa wielokrotnie krócej, niż gdyby była realizowana przez prosty skrypt
+- **niewykrywalność** - wszystkie działania realizowane są poniżej zainstalowanego systemu operacyjnego, a więc totalnie niewidoczne dla programów antywirusowych, DLP, SIEM, EDR i jakichkolwiek innych
+- **obsługę szyfrowania dysków** - wspierane jest szyfrowanie [BitLocker](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(Bitlocker)), [Apple FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)), [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS)) i [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt)), włączając automatyczne znajdowanie właściwego klucza odzyskującego (o ile oczywiście został wgrany)
+- **bezpieczeństwo operatora** - [bez znajomości hasła](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure) do zaszyfrowanej partycji z danymi, nie da się odróżnić Funkcjonariusza od zwykłego Kali Linuxa, ani udowodnić faktu dokonania eksfiltracji danych - zaś dzięki algorytmowi PBKDF2, odgadnięcie hasła metodą brute force jest niewykonalne
+
+Celem, dla którego został stworzony Funkcjonariusz, jest **drastyczne obniżenie kosztów i progu wejścia dla eksfiltracji danych**, umożliwiając samodzielną realizację takich operacji zwykłym funkcjonariuszom, nie posiadającym wykształcenia IT.
+
+## Przecież CBA kupiło Pegasusa. Czy nadal potrzebujemy do czegokolwiek Funkcjonariusza?
 
 
-
-## Why ever use Drive Badger? This can be done manually, or by ad-hoc script.
-
-That's true. Unlike many other tools from IT security area, Drive Badger is not a Proof-of-Concept kind of tool, bringing some groundbreaking techniques. Everything, what Drive Badger does, can be as well run manually, step by step. 
-
-Instead, what Drive Badger really does, is **doing it all better**, by putting the maximum focus on:
-
-- **speed** - the whole operation is fully automated, and there are over 400 unique [exclude rules](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories), which reduce the amount of files to be copied by eliminating low-value files and directories from the list, and thus save typically over 95% of the time, that would be spent by "naive" script
-- **stealth** - the whole operation is done below the installed operating system, so totally invisible to the installed security software (anti-virus, DLP, SIEM, EDR etc.)
-- **support for drive encryption** - [Microsoft BitLocker](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(Bitlocker)), [Apple FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)), [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS)) and [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt)) encryption is supported, including automated matching the keys given as flat list, to particular encrypted partitions
-- **operator safety** - there is no way to distinguish between Drive Badger and ordinary Kali Linux Live drive, or to prove the fact of data exfiltration, until someone [knows the proper password](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure) (and thanks to PBKDF2 algorithm, there is no way to crack it)
-
-So, the real purpose of Drive Badger is to **change the economics of covert data exfiltration attacks (make them more affordable)**, by reducing the overall risk of the operation, and also by lowering the entry threshold for the operator, who no longer needs to have IT background.
-
-
-## My country bought Pegasus (or any similar solution). Do our police officers still need Drive Badger for anything?
 
 Pegasus is a [very expensive](https://tinyurl.com/pegasus-vs), and therefore exclusive solution. Both for targeted subjects, and for potential operators.
 
