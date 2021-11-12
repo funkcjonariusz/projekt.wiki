@@ -1,6 +1,6 @@
 ## Czym jest projekt Funkcjonariusz?
 
-[Funkcjonariusz](https://funkcjonariusz.com/) to platforma do eksfiltracji danych - czyli do **kopiowania danych z czyjegoś komputera lub telefonu na Twoje urządzenie USB. Najczęściej bez wiedzy i/lub zgody właściciela, w dyskretny sposób.**
+[Funkcjonariusz](https://funkcjonariusz.com/) to platforma do ukrytej eksfiltracji danych - czyli do **kopiowania danych z czyjegoś komputera lub telefonu na Twoje urządzenie USB.** Najczęściej bez wiedzy i/lub zgody właściciela, w dyskretny sposób.
 
 
 
