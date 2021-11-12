@@ -18,4 +18,4 @@ Poza tym, eksfiltracja danych może być półlegalna ("śliska" i trudna do pos
 
 [Funkcjonariusz](https://github.com/funkcjonariusz/funkcjonariusz/wiki) (Drive Badger) - zrób wszystko to, co jesteś w stanie, aby **albo wyłączyć komputer, albo odłączyć od niego dysk USB**. Nie zapomnij też zapoznać się z pełną [procedurą awaryjną](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure) na wypadek nieprzewidzianych okoliczności.
 
-[Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki) (Mobile Badger) - w tym trybie, karta pamięci ani dysk docelowy nie są szyfrowane, więc zrób wszystko to, co jesteś w stanie, aby **zniszczyć jedno i drugie**.
+[Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki) (Mobile Badger) - w tym trybie, **karta pamięci i dysk docelowy nie są szyfrowane**, więc zrób wszystko to, co jesteś w stanie, aby **zniszczyć jedno i drugie**.
