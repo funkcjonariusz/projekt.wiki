@@ -19,7 +19,7 @@ W instrukcjach możesz spotkać się z dwoma nazwami produktów:
 - [Drive Badger](https://github.com/drivebadger/drivebadger/wiki) - polski odpowiednik to po prostu [Funkcjonariusz](https://github.com/funkcjonariusz/funkcjonariusz/wiki)
 - [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) - polski odpowiednik to [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki)
 
-## Po co mi ten cały Funkcjonariusz, skoro mogę zrobić to ręcznie albo prostym skryptem?
+## Po co mi Funkcjonariusz, skoro mogę zrobić to ręcznie albo prostym skryptem?
 
 To prawda. W przeciwieństwie do wielu ITSEC-owych narzędzi, Funkcjonariusz nie jest narzędziem typu Proof-of-Concept, dostarczającym jakichś przełomowych, eksperymentalnych technik. Wszystko, co Funkcjonariusz robi, może być równie dobrze wykonane ręcznie, krok po kroku.
 
