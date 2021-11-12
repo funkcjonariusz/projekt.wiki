@@ -53,9 +53,11 @@ Więc o ile w przypadku dostępu do Pegasusa można mówić o wielkim szczęści
 
 Błąd. Zobacz artykuł o [hookach](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories).
 
-Hooki analizują każdą eksfiltrowaną partycję i **jeśli znajdą na niej określone pliki, mogą wyciągnąć z nich informacje (najczęściej dane dostępowe do różnego typu udziałów sieciowych) i przy ich użyciu dokonać eksfiltracji również tych udziałów sieciowych**. Obecnie dostępne hooki:
+Hooki analizują każdą eksfiltrowaną partycję i **jeśli znajdą na niej określone pliki, mogą wyciągnąć z nich informacje (najczęściej dane dostępowe do różnego typu udziałów sieciowych) i przy ich użyciu dokonać eksfiltracji również tych udziałów sieciowych**.
 
-- dla Windows - wyciąganie haseł do kont FTP zapisanych przez Total Commandera w plikach `wcx_ftp.ini`
+Obecnie dostępne hooki analizują:
+
+- dla Windows - hasła do kont FTP zapisane przez Total Commandera w plikach `wcx_ftp.ini`
 - dla Linuxa - udziały `smbfs`/`cifs` i `nfs` montowane statycznie na podstawie wpisów w plikach `/etc/fstab`
 
 ## Czy Funkcjonariusz może być użyty do podkładania dowodów?
