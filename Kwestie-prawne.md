@@ -16,7 +16,6 @@ Poza tym, eksfiltracja danych może być półlegalna ("śliska" i trudna do pos
 
 ## Co jeśli zostanę złapany na gorącym uczynku?
 
+[Funkcjonariusz](https://github.com/funkcjonariusz/funkcjonariusz/wiki) - zrób wszystko to, co jesteś w stanie, aby **albo wyłączyć komputer, albo odłączyć od niego dysk USB**. Nie zapomnij też zapoznać się z pełną [procedurą awaryjną](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure) na wypadek nieprzewidzianych okoliczności.
 
-In [Drive Badger](https://github.com/drivebadger/drivebadger/wiki) mode, do whatever's possible to **either turn off the computer, or disconnect the USB drive with Drive Badger**. Also, don't forget to read the full [emergency procedure](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure).
-
-In [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) mode, target drive is not encrypted, so do whatever's possible to **destroy both MicroSD card and target drive**.
+[Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki) - w tym trybie, karta pamięci ani dysk docelowy nie są szyfrowane, więc zrób wszystko to, co jesteś w stanie, aby **zniszczyć jedno i drugie**.
