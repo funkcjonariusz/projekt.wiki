@@ -7,7 +7,7 @@ Z przyczyn technicznych, projekt Funkcjonariusz jest podzielony na 2 osobne **pr
 - [Funkcjonariusz](https://github.com/funkcjonariusz/funkcjonariusz/wiki) jest instalowany na Twoim [dysku USB](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) i jest nakładką na [Kali Linuxa](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) (tj. dystrybucję Linuxa służącą do testów bezpieczeństwa IT). Narzędzie to, po uruchomieniu na komputerze ofiary, wykrywa [dyski twarde](https://github.com/drivebadger/drivebadger/wiki/Tested-systems) i inne potencjalne źródła danych, po czym automatycznie zaczyna kopiować z nich dane na Twój dysk USB.
 - [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki) jest instalowany na [Twoim komputerze](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware) (może to być komputer stacjonarny, laptop, albo nawet Raspberry Pi) i jest nakładką na Debiana, Ubuntu lub Raspbiana. Przygotowany w ten sposób komputer rozpoznaje podłączane [urządzenia mobilne](https://github.com/drivebadger/mobilebadger/wiki/Tested-systems) (Android, iPhone i inne), aparaty cyfrowe, oraz dyski USB - po czym automatycznie zaczyna kopiować z nich dane [na Twój dysk USB albo na wewnętrzną kartę pamięci](https://github.com/drivebadger/mobilebadger/wiki/Data-storage).
 
-# Funkcjonariusz vs Drive Badger
+## Funkcjonariusz vs Drive Badger
 
 Projekt [Funkcjonariusz](https://funkcjonariusz.com/) jest polskim tłumaczeniem projektu [Drive Badger](https://drivebadger.com/).
 Wszystkie [polskie instrukcje](https://github.com/funkcjonariusz/instrukcje/wiki) są dostosowane do specyfiki polskiego prawa, a więc w szczególności są kompatybilne z art. 220 § 3 Kodeksu postępowania karnego.
