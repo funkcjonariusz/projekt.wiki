@@ -34,19 +34,18 @@ Celem, dla którego został stworzony Funkcjonariusz, jest **drastyczne obniżen
 
 ## Przecież CBA kupiło Pegasusa. Więc po co nam Funkcjonariusz?
 
+Pegasus jest [bardzo drogim](https://tinyurl.com/pegasus-vs) i przez to w pewien sposób ekskluzywnym narzędziem: sama tylko licencja na każde kolejne śledzone urządzenie, nie licząc kosztów szkoleń dodatkowych operatorów, czy potrzebnego sprzętu, to ok. 40 tys. zł netto. Ogranicza to skalę stosowania Pegasusa, zarówno od strony potencjalnych celów, jak i operatorów.
 
+Większość krajów kupuje licencje na od 20 do 50 śledzonych urządzeń, niezależnie czy mowa o systemie Pegasus, DevilsTongue, RCS, czy dowolnym innym systemie tego typu. CBA najprawdopodobniej kupiło 30 lub 35 licencji, aczkolwiek jest to informacja nieoficjalna i niepotwierdzona. Niezależnie od konkretnej liczby, taki przedział umożliwia śledzenie tylko najbardziej niebezpiecznych przestępców.
 
-Pegasus is a [very expensive](https://tinyurl.com/pegasus-vs), and therefore exclusive solution. Both for targeted subjects, and for potential operators.
+**Z Twojej indywidualnej perspektywy** jako policjanta bądź funkcjonariusza innej służby, oznacza to, że albo jesteś szczęśliwcem, który ma dostęp do tego systemu i może robić karierę przy jego pomocy - albo nie jesteś i masz pecha. W samej polskiej policji pracuje ok. 98 tysięcy funkcjonariuszy, co oznacza, że tylko statystycznie masz 0.036% szans na taką karierę - w praktyce jednak, jeśli pracujesz poza Warszawą, Twoje szanse spadają dokładnie do zera.
 
-Most countries buy between 20 and 50 tracking licenses, no matter if they choose Pegasus, DevilsTongue, RCS or any other commercial solution. This fact will always limit its use only against the most dangerous criminals.
+Z drugiej strony, Funkcjonariusz to projekt open source, w pełni darmowy, którego możesz użyć samodzielnie, bez decyzji i kontroli przełożonych. Wszystko czego potrzebujesz to:
 
-**From your individual perspective** as an officer, you either are the lucky guy who has been granted access, or not. And you either can use Pegasus as your career booster, or not. **In 99.9% cases, NOT. And this is not your decision.**
-
-On the contrary, Drive Badger is fully open source project. You get all the software and manuals for free. What you need, is:
-- time to read and understand everything
-- time to plan the individual operation against your target
-- some small money for the [hardware equipment](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) (everything should be available at normal computer stores)
-- trusted partner(s) with [similar badge/powers](https://github.com/drivebadger/project/wiki/Legal-questions) as yours (to perform [bigger](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack) operations)
+- czas na przeczytanie i zrozumienie dokumentacji
+- czas na planowanie operacji przeciwko Twoim celom
+- niedużych pieniędzy na [sprzęt](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) (wszystko powinno być dostępne w większości sklepów komputerowych)
+- partnera (jednego lub więcej) z [legitymacją](https://github.com/drivebadger/project/wiki/Legal-questions) (a tym samym podobnymi uprawnieniami służbowymi) - w przypadku [większych realizacji](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)
 
 So you can use Drive Badger just like any other private, non-standard equipment, to improve your work results. **This is only your decision.**
 
