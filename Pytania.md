@@ -53,16 +53,15 @@ Więc o ile w przypadku dostępu do Pegasusa można mówić o wielkim szczęści
 
 Błąd. Zobacz artykuł o [hookach](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories).
 
+Hooki analizują każdą eksfiltrowaną partycję i **jeśli znajdą na niej określone pliki, mogą wyciągnąć z nich informacje (najczęściej dane dostępowe do różnego typu udziałów sieciowych) i przy ich użyciu dokonać eksfiltracji również tych udziałów sieciowych**. Obecnie dostępne hooki:
+
+- dla Windows - wyciąganie haseł do kont FTP zapisanych przez Total Commandera w plikach `wcx_ftp.ini`
+- dla Linuxa - udziały `smbfs`/`cifs` i `nfs` montowane statycznie na podstawie wpisów w plikach `/etc/fstab`
+
+## Czy Funkcjonariusz może być użyty do podkładania dowodów?
 
 
 
-Hooks analyze each copied partition - and **if particular files are found, they are analyzed and Drive Badger can use information extracted from them to exfiltrate network shares as well**:
-
-- on Windows - passwords for FTP accounts stored in `wcx_ftp.ini` files by Total Commander
-- on Linux - `smbfs`/`cifs` and `nfs` shares mounted statically in `/etc/fstab` files
-
-
-## Can Drive Badger be used to plant evidence?
 
 While Drive Badger's main functionality is data exfiltration, it is also **able to make changes to the copied filesystem:** create files or directories, write data into them, rename, delete etc. - as long as processed drive/filesystem is writable.
 
