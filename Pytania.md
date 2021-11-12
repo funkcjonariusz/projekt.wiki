@@ -32,13 +32,13 @@ Natomiast **Funkcjonariusz robi to wszystko lepiej**, kładąc bardzo duży naci
 
 Celem, dla którego został stworzony Funkcjonariusz, jest **drastyczne obniżenie kosztów i progu wejścia dla eksfiltracji danych**, umożliwiając samodzielną realizację takich operacji zwykłym funkcjonariuszom, nie posiadającym wykształcenia IT.
 
-## Przecież CBA kupiło Pegasusa. Więc po co nam Funkcjonariusz?
+## Przecież CBA kupiło Pegasusa. Więc po co mi Funkcjonariusz?
 
 Pegasus jest [bardzo drogim](https://tinyurl.com/pegasus-vs) i przez to w pewien sposób ekskluzywnym narzędziem: sama tylko licencja na każde kolejne śledzone urządzenie, nie licząc kosztów szkoleń dodatkowych operatorów, czy potrzebnego sprzętu, to ok. 40 tys. zł netto. Ogranicza to skalę stosowania Pegasusa, zarówno od strony potencjalnych celów, jak i operatorów.
 
 Większość krajów kupuje licencje na od 20 do 50 śledzonych urządzeń, niezależnie czy mowa o systemie Pegasus, DevilsTongue, RCS, czy dowolnym innym systemie tego typu. CBA najprawdopodobniej kupiło 30 lub 35 licencji, aczkolwiek jest to informacja nieoficjalna i niepotwierdzona. Niezależnie od konkretnej liczby, taki przedział umożliwia śledzenie tylko najbardziej niebezpiecznych przestępców.
 
-**Z Twojej indywidualnej perspektywy** jako policjanta bądź funkcjonariusza innej służby, oznacza to, że albo jesteś szczęśliwcem, który ma dostęp do tego systemu i może robić karierę przy jego pomocy - albo nie jesteś i masz pecha. W samej polskiej policji pracuje ok. 98 tysięcy funkcjonariuszy, co oznacza, że tylko statystycznie masz zaledwie 0.036% szans na taką karierę - a jeśli pracujesz poza Warszawą, Twoje szanse spadają dokładnie do zera.
+**Z Twojej indywidualnej perspektywy** jako policjanta bądź funkcjonariusza innej służby (np. CBA), oznacza to, że albo jesteś szczęśliwcem, który ma dostęp do tego systemu i może robić karierę przy jego pomocy - albo nie jesteś i masz pecha. W samej polskiej policji pracuje ok. 98 tysięcy funkcjonariuszy, co oznacza, że tylko statystycznie masz zaledwie 0.036% szans na taką karierę - a jeśli pracujesz poza Warszawą, Twoje szanse spadają dokładnie do zera.
 
 Z drugiej strony, Funkcjonariusz to projekt open source, w pełni darmowy, którego **możesz użyć samodzielnie, bez decyzji i kontroli przełożonych.** Wszystko czego potrzebujesz to:
 
@@ -49,10 +49,12 @@ Z drugiej strony, Funkcjonariusz to projekt open source, w pełni darmowy, któr
 
 Więc o ile w przypadku dostępu do Pegasusa można mówić o wielkim szczęściu (a także o wielkich wymaganiach i oczekiwaniach ze strony przełożonych), o tyle o użyciu Funkcjonariusza decydujesz sam.
 
-## Jeśli kopiowanie danych odbywa się przy wyłączonym Windows, to nie ma dostępu do sieci?
+## Jeśli kopiowanie danych odbywa się przy wyłączonym Windows, to nie ma dostępu do udziałów sieciowych?
+
+Błąd. Zobacz artykuł o [hookach](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories).
 
 
-Wrong. Please see [hooks](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories).
+
 
 Hooks analyze each copied partition - and **if particular files are found, they are analyzed and Drive Badger can use information extracted from them to exfiltrate network shares as well**:
 
