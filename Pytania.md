@@ -38,19 +38,19 @@ Pegasus jest [bardzo drogim](https://tinyurl.com/pegasus-vs) i przez to w pewien
 
 Większość krajów kupuje licencje na od 20 do 50 śledzonych urządzeń, niezależnie czy mowa o systemie Pegasus, DevilsTongue, RCS, czy dowolnym innym systemie tego typu. CBA najprawdopodobniej kupiło 30 lub 35 licencji, aczkolwiek jest to informacja nieoficjalna i niepotwierdzona. Niezależnie od konkretnej liczby, taki przedział umożliwia śledzenie tylko najbardziej niebezpiecznych przestępców.
 
-**Z Twojej indywidualnej perspektywy** jako policjanta bądź funkcjonariusza innej służby, oznacza to, że albo jesteś szczęśliwcem, który ma dostęp do tego systemu i może robić karierę przy jego pomocy - albo nie jesteś i masz pecha. W samej polskiej policji pracuje ok. 98 tysięcy funkcjonariuszy, co oznacza, że tylko statystycznie masz 0.036% szans na taką karierę - w praktyce jednak, jeśli pracujesz poza Warszawą, Twoje szanse spadają dokładnie do zera.
+**Z Twojej indywidualnej perspektywy** jako policjanta bądź funkcjonariusza innej służby, oznacza to, że albo jesteś szczęśliwcem, który ma dostęp do tego systemu i może robić karierę przy jego pomocy - albo nie jesteś i masz pecha. W samej polskiej policji pracuje ok. 98 tysięcy funkcjonariuszy, co oznacza, że tylko statystycznie masz zaledwie 0.036% szans na taką karierę - a jeśli pracujesz poza Warszawą, Twoje szanse spadają dokładnie do zera.
 
-Z drugiej strony, Funkcjonariusz to projekt open source, w pełni darmowy, którego możesz użyć samodzielnie, bez decyzji i kontroli przełożonych. Wszystko czego potrzebujesz to:
+Z drugiej strony, Funkcjonariusz to projekt open source, w pełni darmowy, którego **możesz użyć samodzielnie, bez decyzji i kontroli przełożonych.** Wszystko czego potrzebujesz to:
 
 - czas na przeczytanie i zrozumienie dokumentacji
 - czas na planowanie operacji przeciwko Twoim celom
 - niedużych pieniędzy na [sprzęt](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) (wszystko powinno być dostępne w większości sklepów komputerowych)
-- partnera (jednego lub więcej) z [legitymacją](https://github.com/drivebadger/project/wiki/Legal-questions) (a tym samym podobnymi uprawnieniami służbowymi) - w przypadku [większych realizacji](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)
+- partnera (jednego lub więcej) z [legitymacją](Kwestie-prawne) (a tym samym podobnymi uprawnieniami służbowymi) - w przypadku [większych realizacji](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)
 
-So you can use Drive Badger just like any other private, non-standard equipment, to improve your work results. **This is only your decision.**
+Więc o ile w przypadku dostępu do Pegasusa można mówić o wielkim szczęściu (a także o wielkich wymaganiach i oczekiwaniach ze strony przełożonych), o tyle o użyciu Funkcjonariusza decydujesz sam.
 
+## Jeśli kopiowanie danych odbywa się przy wyłączonym Windows, to nie ma dostępu do sieci?
 
-## If the operation is done offline, then only the local computer is exfiltrated, right?
 
 Wrong. Please see [hooks](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories).
 
