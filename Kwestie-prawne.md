@@ -1,0 +1,22 @@
+## Czy eksfiltracja danych jest legalna?
+
+To zależy od konkretnych okoliczności.
+
+**Generalnie**, eksfiltracja danych jest legalna jeśli:
+
+- reprezentujesz podmiot uprawniony do działania w trybie art. 220 § 3 Kodeksu postępowania karnego (np. jesteś policjantem) i dokonujesz eksfiltracji danych w ramach wykonywania czynności służbowych
+- pracujesz w zespole odpowiedzialnym za bezpieczeństwo IT swojej firmy i chcesz zasymulować atak **w ramach tej firmy** (w celu znalezienia potencjalnych luk i zabezpieczenia jej systemów informatycznych, w ramach art. 269b § 1a Kodeksu karnego)
+- pracujesz w firmie zajmującej się bezpieczeństwem IT i chcesz zasymulować atak na klienta (**po podpisaniu niezbędnych dokumentów**, na zasadzie j/w)
+- robisz to na swoich własnych komputerach, wyłącznie w celu poszerzania własnej wiedzy
+
+Poza tym, eksfiltracja danych może być półlegalna ("śliska" i trudna do postawienia konkretnych zarzutów, a tym bardziej ich udowodnienia i doprowadzenia do skazania), jeśli:
+
+- reprezentujesz podmiot uprawniony do działania w trybie art. 220 § 3 Kodeksu postępowania karnego, ale podejmujesz takie działania na własną rękę (wówczas, zależnie od szczegółowych okoliczności, może być mowa "zaledwie" o przewinieniu dyscyplinarnym - np. art. 132 Ustawy o Policji)
+- jesteś osobą posiadającą immunitet materialny lub formalny (pamiętaj aby dokładnie zapoznać się z ograniczeniami tego immunitetu, w szczególności formalnego)
+
+## Co jeśli zostanę złapany na gorącym uczynku?
+
+
+In [Drive Badger](https://github.com/drivebadger/drivebadger/wiki) mode, do whatever's possible to **either turn off the computer, or disconnect the USB drive with Drive Badger**. Also, don't forget to read the full [emergency procedure](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure).
+
+In [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) mode, target drive is not encrypted, so do whatever's possible to **destroy both MicroSD card and target drive**.
