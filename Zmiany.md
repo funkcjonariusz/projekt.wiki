@@ -37,7 +37,7 @@
 
 ## Marzec 2021
 
-- finally added support for exfiltrating Mac OS (including new APFS filesystem and [FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)) encryption)
+- dodane wsparcie dla eksfiltracji Mac OS (w tym nowego sytemu plików APFS i szyfrowania [FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)))
 
 ## Wcześniejsze zmiany
 
