@@ -75,6 +75,4 @@ Nie. Stworzyłem cały ten projekt z przyczyn czysto ideologicznych. Mam za co �
 - dystrybucja [Linuxa](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) działająca pod spodem również jest dostarczana jako open source
 - jedyne za co płacisz to sprzęt komputerowy, przede wszystkim [dyski USB, najlepiej SSD](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) (oraz [inny sprzęt](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware) w przypadku Funkcjonariusza Mobilnego) - to wszystko kupujesz jednak osobno w dowolnym sklepie komputerowym
 
-
-
-Of course, I'm [open for sponsoring](https://github.com/drivebadger/project/wiki/Sponsoring) either Drive Badger or [my other open source projects](https://github.com/sponsors/tomaszklim) - but it's your individual, voluntary decision, whether to donate anything.
+Natomiast chętnie przyjmę [wsparcie](Sponsoring), zarówno dla projektu Funkcjonariusz, jak i dla [innych moich projektów open source](https://github.com/sponsors/tomaszklim) - to jednak Twoja dobrowolna decyzja.
