@@ -51,7 +51,7 @@ Więc o ile w przypadku dostępu do Pegasusa można mówić o wielkim szczęści
 
 ## Jeśli kopiowanie danych odbywa się przy wyłączonym Windows, to nie ma dostępu do udziałów sieciowych?
 
-Błąd. Zobacz artykuł o [hookach](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories).
+Błąd. Funkcjonariusz wyposażony jest w system rozszerzeń zwanych [hookami](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories).
 
 Hooki analizują każdą eksfiltrowaną partycję i **jeśli znajdą na niej określone pliki, mogą wyciągnąć z nich informacje (najczęściej dane dostępowe do różnego typu udziałów sieciowych) i przy ich użyciu dokonać eksfiltracji również tych udziałów sieciowych**.
 
@@ -60,22 +60,21 @@ Obecnie dostępne hooki analizują:
 - dla Windows - hasła do kont FTP zapisane przez Total Commandera w plikach `wcx_ftp.ini`
 - dla Linuxa - udziały `smbfs`/`cifs` i `nfs` montowane statycznie na podstawie wpisów w plikach `/etc/fstab`
 
-## Czy Funkcjonariusz może być użyty do podkładania dowodów?
+## Czy Funkcjonariusz nadaje się do podkładania dowodów?
+
+Główną funkcjonalnością Funkcjonariusza jest eksfiltracja danych - jednakże **ma on również możliwość modyfikacji podłączanych systemów plików**: tworzenia plików i katalogów, zapisywania danych, zmian nazw, kasowania itd. Oczywiście pod warunkiem, że dane urządzenie i sam system plików pozwalają na zapis.
+
+Funkcjonalność ta nazywa się ["filesystem injection"](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) i jest realizowana przez rozszerzenia zwane "injectorami". W repozytorium [injectors-playground](https://github.com/drivebadger/injectors-playground) znajdziesz przykłady injectorów z komentarzami opisującymi ich sposób działania.
+
+## Czy oczekujesz jakichś pieniędzy za to oprogramowanie?
+
+Nie. Stworzyłem cały ten projekt z przyczyn czysto ideologicznych. Mam za co żyć i niczego tutaj nie sprzedaję.
+
+- Funkcjonariusz, Funkcjonariusz Mobilny, oraz dołączona do nich dokumentacja, dostarczane są całkowicie za darmo, na [licencji open source](https://github.com/funkcjonariusz/projekt/blob/master/LICENSE)
+- cały kod źródłowy napisany jest w taki sposób, aby jak najbardziej ułatwić jego zrozumienie i weryfikację sposobu działania
+- dystrybucja [Linuxa](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) działająca pod spodem również jest dostarczana jako open source
+- jedyne za co płacisz to sprzęt komputerowy, przede wszystkim [dyski USB, najlepiej SSD](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) (oraz [inny sprzęt](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware) w przypadku Funkcjonariusza Mobilnego) - to wszystko kupujesz jednak osobno w dowolnym sklepie komputerowym
 
 
-
-
-While Drive Badger's main functionality is data exfiltration, it is also **able to make changes to the copied filesystem:** create files or directories, write data into them, rename, delete etc. - as long as processed drive/filesystem is writable.
-
-This feature is called [filesystem injection](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) and is done by "injectors". See [injectors-playground](https://github.com/drivebadger/injectors-playground) repository for example scripts.
-
-
-## Do you want any money?
-
-No. I created Drive Badger and Mobile Badger for purely ideological reasons. I have money for living, and I don't sell anything here.
-
-- Drive Badger and Mobile Badger software are 100% free and open source, including all manuals - and all the code is written in possibly high-level way, to be as short and easy to understand/review as possible
-- underlying [Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) distributions are also open source
-- you need just an USB drive, [preferably a few fast ones](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) (or [a bit more equipment](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware) for Mobile Badger) - however you buy them separately in your local computer store
 
 Of course, I'm [open for sponsoring](https://github.com/drivebadger/project/wiki/Sponsoring) either Drive Badger or [my other open source projects](https://github.com/sponsors/tomaszklim) - but it's your individual, voluntary decision, whether to donate anything.
