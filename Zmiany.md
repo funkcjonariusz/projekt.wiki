@@ -39,6 +39,6 @@
 
 - finally added support for exfiltrating Mac OS (including new APFS filesystem and [FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)) encryption)
 
-## Wcześniejsza historia zmian
+## Wcześniejsze zmiany
 
 - zobacz pełną historię zmian od kwietnia 2017 do [teraz](https://funkcjonariusz.com/historia.html)
