@@ -19,21 +19,20 @@
 
 ## Lipiec 2021
 
-- Windows 11 is officially supported and joins the group of continuously retested systems
-- Drive Badger can be run in new mode, as primary OS on Raspberry Pi or any other computer with Debian/Ubuntu - this new mode leverages all [configuration](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) and [hooks](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories), and brings support for:
-  - MTP devices: phones, tablets etc.
-  - PTP devices: mainly photo cameras, but also phones etc.
-  - external USB drives (when it's [impossible to exfiltrate data](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(damaged-USB-ports)) straight from victim computer)
-
+- dodane wsparcie dla Windows 11
+- dodane nowe narzędzie Funkcjonariusz Mobilny (Mobile Badger), działające na Raspberry Pi lub dowolnym komputerze z Debianem/Ubuntu - używa ono tej samej [konfiguracji](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) i [hooków](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories), obsługując:
+  - urządzenia MTP: telefony, tablety itp.
+  - urządzenia PTP: aparaty cyfrowe, niektóre telefony itp.
+  - pen drive'y i dyski zewnętrzne USB (jeśli ich eksfiltracja w normalnym trybie [jest niemożliwa](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(damaged-USB-ports)))
 
 ## Czerwiec 2021
 
-- added support for [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt)) encryption
+- dodane wsparcie dla szyfrowania [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt))
 
 ## Kwiecień 2021
 
-- added support for [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS)) encryption
-- finished the documentation (as planned for the start)
+- dodane wsparcie dla szyfrowania [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS))
+- ukończona dokumentacja (w zakresie, jaki planowaliśmy na początek)
 
 ## Marzec 2021
 
