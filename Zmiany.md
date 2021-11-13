@@ -6,21 +6,19 @@
 
 ## Wrzesień 2021
 
-- added support for filesystem injection (making changes to exfiltrated partitions), along with [documentation](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) and [a few examples](https://github.com/drivebadger/injectors-playground)
-- reimplemented old hardware drivers for Mobile Badger (now available in a [separate repository](https://github.com/drivebadger/ext-mobile-drivers) to avoid possible copyright problems with future drivers), see the [new Wiki page](https://github.com/drivebadger/mobilebadger/wiki/Events-display)
-
+- dodany mechanizm "filesystem injection" (umożliwiający wprowadzanie do eksfiltrowanych systemów plików zmian w locie), razem z [dokumentacją](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) i [przykładami użycia](https://github.com/drivebadger/injectors-playground)
+- dodane stare [sterowniki wyświetlaczy](https://github.com/drivebadger/mobilebadger/wiki/Events-display) dla Funkcjonariusza Mobilnego - tym razem w formie [osobnego repozytorium](https://github.com/drivebadger/ext-mobile-drivers), aby do głównego repozytorium nie pakować zależności na różnych, potencjalnie niekompatybilnych licencjach
 
 ## Sierpień 2021
 
-- added support for MMC drives
-- added [detailed comparison](https://tinyurl.com/pegasus-vs) between Drive Badger and competitive tools for lawful interception
-- finally implemented proper loading of drive encryption keys previously matched to current drive
-
+- dodane wsparcie dla dysków MMC
+- udostępniliśmy arkusz ze [szczegółowym porównaniem](https://tinyurl.com/pegasus-vs) możliwości Funkcjonariusza z komercyjnymi narzędziami tego typu (Pegasus, DevilsTongue i innymi)
+- raz dopasowany do dysku klucz szyfrujący jest zapisywany i automatycznie ładowany przy każdym kolejnym podejściu
 
 ## Lipiec 2021
 
 - dodane wsparcie dla Windows 11
-- dodane nowe narzędzie Funkcjonariusz Mobilny (Mobile Badger), działające na Raspberry Pi lub dowolnym komputerze z Debianem/Ubuntu - używa ono tej samej [konfiguracji](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) i [hooków](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories), obsługując:
+- dodane nowe narzędzie [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki) (Mobile Badger), działające na Raspberry Pi lub dowolnym komputerze z Debianem/Ubuntu - używa ono tej samej [konfiguracji](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) i [hooków](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories), obsługując:
   - urządzenia MTP: telefony, tablety itp.
   - urządzenia PTP: aparaty cyfrowe, niektóre telefony itp.
   - pen drive'y i dyski zewnętrzne USB (jeśli ich eksfiltracja w normalnym trybie [jest niemożliwa](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(damaged-USB-ports)))
