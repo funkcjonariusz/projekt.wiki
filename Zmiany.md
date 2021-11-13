@@ -1,13 +1,13 @@
 ## Październik 2021
 
-- started first Drive Badger national branding project: [Funkcjonariusz](https://funkcjonariusz.com/) for Poland
-- started restructuring [main Wiki](https://github.com/drivebadger/drivebadger/wiki) into 2 new ones: [field manuals](https://github.com/drivebadger/fieldmanual/wiki) (operational manuals and various other content outside products scope) and [project](https://github.com/drivebadger/project/wiki) (pages related to the overall project, not just the product - News, [Roadmap](Roadmap) etc.)
+- uruchomiony projekt [Funkcjonariusz](https://funkcjonariusz.com/), czyli pierwszy z projektów adaptujących Drive Badgera do realiów konkretnych krajów
+- porządki i restrukturyzacja stron Wiki: z dotychczasowego [głównego Wiki](https://github.com/drivebadger/drivebadger/wiki) wydzielone 2 nowe: [field manuals](https://github.com/drivebadger/fieldmanual/wiki) (podręczniki operacyjne i inne materiały wykraczające poza zakres samego projektu) i [project](https://github.com/drivebadger/project/wiki) (sprawy związane z całością projektu, a nie tylko produktami - np. [Zmiany](Zmiany))
 
 
 ## Wrzesień 2021
 
 - dodany mechanizm "filesystem injection" (umożliwiający wprowadzanie do eksfiltrowanych systemów plików zmian w locie), razem z [dokumentacją](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) i [przykładami użycia](https://github.com/drivebadger/injectors-playground)
-- dodane stare [sterowniki wyświetlaczy](https://github.com/drivebadger/mobilebadger/wiki/Events-display) dla Funkcjonariusza Mobilnego (Mobile Badgera) - tym razem w formie [osobnego repozytorium](https://github.com/drivebadger/ext-mobile-drivers), aby do głównego repozytorium nie pakować zależności na różnych, potencjalnie niekompatybilnych licencjach
+- przeniesione ze starych wersji produktów stare [sterowniki wyświetlaczy](https://github.com/drivebadger/mobilebadger/wiki/Events-display) dla Funkcjonariusza Mobilnego (Mobile Badgera) - tym razem w formie [osobnego repozytorium](https://github.com/drivebadger/ext-mobile-drivers), aby do głównego repozytorium nie pakować zależności na różnych, potencjalnie niekompatybilnych licencjach
 
 ## Sierpień 2021
 
