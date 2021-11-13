@@ -7,12 +7,12 @@
 ## Wrzesień 2021
 
 - dodany mechanizm "filesystem injection" (umożliwiający wprowadzanie do eksfiltrowanych systemów plików zmian w locie), razem z [dokumentacją](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) i [przykładami użycia](https://github.com/drivebadger/injectors-playground)
-- dodane stare [sterowniki wyświetlaczy](https://github.com/drivebadger/mobilebadger/wiki/Events-display) dla Funkcjonariusza Mobilnego - tym razem w formie [osobnego repozytorium](https://github.com/drivebadger/ext-mobile-drivers), aby do głównego repozytorium nie pakować zależności na różnych, potencjalnie niekompatybilnych licencjach
+- dodane stare [sterowniki wyświetlaczy](https://github.com/drivebadger/mobilebadger/wiki/Events-display) dla Funkcjonariusza Mobilnego (Mobile Badgera) - tym razem w formie [osobnego repozytorium](https://github.com/drivebadger/ext-mobile-drivers), aby do głównego repozytorium nie pakować zależności na różnych, potencjalnie niekompatybilnych licencjach
 
 ## Sierpień 2021
 
 - dodane wsparcie dla dysków MMC
-- udostępniliśmy arkusz ze [szczegółowym porównaniem](https://tinyurl.com/pegasus-vs) możliwości Funkcjonariusza z komercyjnymi narzędziami tego typu (Pegasus, DevilsTongue i innymi)
+- udostępniliśmy arkusz ze [szczegółowym porównaniem](https://tinyurl.com/pegasus-vs) możliwości Funkcjonariusza (Drive Badgera) z komercyjnymi narzędziami tego typu (Pegasus, DevilsTongue i innymi)
 - raz dopasowany do dysku klucz szyfrujący jest zapisywany i automatycznie ładowany przy każdym kolejnym podejściu
 
 ## Lipiec 2021
