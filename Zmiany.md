@@ -1,7 +1,7 @@
 ## Październik 2021
 
 - uruchomiony projekt [Funkcjonariusz](https://funkcjonariusz.com/), czyli pierwszy z projektów adaptujących Drive Badgera do realiów konkretnych krajów
-- porządki i restrukturyzacja stron Wiki: z dotychczasowego [głównego Wiki](https://github.com/drivebadger/drivebadger/wiki) wydzielone 2 nowe: [field manuals](https://github.com/drivebadger/fieldmanual/wiki) (podręczniki operacyjne i inne materiały wykraczające poza zakres samego projektu) i [project](https://github.com/drivebadger/project/wiki) (sprawy związane z całością projektu, a nie tylko produktami - np. [Zmiany](Zmiany))
+- porządki i restrukturyzacja stron Wiki: z dotychczasowego [głównego Wiki](https://github.com/drivebadger/drivebadger/wiki) wydzielone 2 nowe: [field manuals](https://github.com/drivebadger/fieldmanual/wiki) (podręczniki operacyjne i inne materiały wykraczające poza zakres samego projektu) i [project](https://github.com/drivebadger/project/wiki) (sprawy związane z całością projektu, a nie tylko produktami - np. [News](https://github.com/drivebadger/project/wiki/News), [Roadmap](https://github.com/drivebadger/project/wiki/Roadmap) itd.)
 
 
 ## Wrzesień 2021
