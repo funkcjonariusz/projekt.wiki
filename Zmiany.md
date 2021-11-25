@@ -18,23 +18,23 @@
 ## Lipiec 2021
 
 - dodane wsparcie dla Windows 11
-- dodane nowe narzędzie [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki) (Mobile Badger), działające na Raspberry Pi lub dowolnym komputerze z Debianem/Ubuntu - używa ono tej samej [konfiguracji](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) i [hooków](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories), obsługując:
+- dodane nowe narzędzie [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki) (Mobile Badger), działające na Raspberry Pi lub dowolnym komputerze z Debianem/Ubuntu - używa ono tej samej [konfiguracji](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja) i [hooków](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Hooki), obsługując:
   - urządzenia MTP: telefony, tablety itp.
   - urządzenia PTP: aparaty cyfrowe, niektóre telefony itp.
   - pen drive'y i dyski zewnętrzne USB (jeśli ich eksfiltracja w normalnym trybie [jest niemożliwa](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(damaged-USB-ports)))
 
 ## Czerwiec 2021
 
-- dodane wsparcie dla szyfrowania [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt))
+- dodane wsparcie dla szyfrowania [VeraCrypt](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(LUKS))
 
 ## Kwiecień 2021
 
-- dodane wsparcie dla szyfrowania [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS))
+- dodane wsparcie dla szyfrowania [LUKS](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(LUKS))
 - ukończona dokumentacja (w zakresie, jaki planowaliśmy na początek)
 
 ## Marzec 2021
 
-- dodane wsparcie dla eksfiltracji Mac OS (w tym nowego sytemu plików APFS i szyfrowania [FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)))
+- dodane wsparcie dla eksfiltracji Mac OS (w tym nowego sytemu plików APFS i szyfrowania [FileVault](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(LUKS)))
 
 ## Wcześniejsze zmiany
 
