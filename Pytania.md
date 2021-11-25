@@ -25,10 +25,10 @@ To prawda. W przeciwieństwie do wielu ITSEC-owych narzędzi, Funkcjonariusz nie
 
 Natomiast **Funkcjonariusz robi to wszystko lepiej**, kładąc bardzo duży nacisk na:
 
-- **wydajność** - cała operacja jest w pełni zautomatyzowana, a kopiowanie danych oparte jest o ponad 400 unikalnych [reguł wykluczających](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories), które redukują ilość danych do skopiowania średnio o ok. 95%, poprzez ominięcie katalogów i plików o niskiej wartości (np. wewnętrznych podkatalogów systemowych Windows) - dzięki temu cała operacja trwa wielokrotnie krócej, niż gdyby była realizowana przez prosty skrypt
+- **wydajność** - cała operacja jest w pełni zautomatyzowana, a kopiowanie danych oparte jest o ponad 400 unikalnych [reguł wykluczających](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja), które redukują ilość danych do skopiowania średnio o ok. 95%, poprzez ominięcie katalogów i plików o niskiej wartości (np. wewnętrznych podkatalogów systemowych Windows) - dzięki temu cała operacja trwa wielokrotnie krócej, niż gdyby była realizowana przez prosty skrypt
 - **niewykrywalność** - wszystkie działania realizowane są poniżej zainstalowanego systemu operacyjnego, a więc totalnie niewidoczne dla programów antywirusowych, DLP, SIEM, EDR i jakichkolwiek innych
-- **obsługę szyfrowania dysków** - wspierane jest szyfrowanie [BitLocker](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(Bitlocker)), [Apple FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)), [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS)) i [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt)), włączając automatyczne znajdowanie właściwego klucza odzyskującego (o ile oczywiście został wgrany)
-- **bezpieczeństwo operatora** - [bez znajomości hasła](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure) do zaszyfrowanej partycji z danymi, nie da się odróżnić Funkcjonariusza od zwykłego Kali Linuxa, ani udowodnić faktu dokonania eksfiltracji danych - zaś dzięki algorytmowi PBKDF2, odgadnięcie hasła metodą brute force jest niewykonalne
+- **obsługę szyfrowania dysków** - wspierane jest szyfrowanie [BitLocker](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(Bitlocker)), [Apple FileVault](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(FileVault)), [LUKS](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(LUKS)) i [VeraCrypt](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow-(VeraCrypt)), włączając automatyczne znajdowanie właściwego klucza odzyskującego (o ile oczywiście został wgrany)
+- **bezpieczeństwo operatora** - [bez znajomości hasła](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Procedura-awaryjna) do zaszyfrowanej partycji z danymi, nie da się odróżnić Funkcjonariusza od zwykłego Kali Linuxa, ani udowodnić faktu dokonania eksfiltracji danych - zaś dzięki algorytmowi PBKDF2, odgadnięcie hasła metodą brute force jest niewykonalne
 
 Celem, dla którego został stworzony Funkcjonariusz, jest **drastyczne obniżenie kosztów i progu wejścia dla eksfiltracji danych**, umożliwiając samodzielną realizację takich operacji zwykłym funkcjonariuszom, nie posiadającym wykształcenia IT.
 
@@ -44,14 +44,14 @@ Z drugiej strony, Funkcjonariusz to projekt open source, w pełni darmowy, któr
 
 - czas na przeczytanie i zrozumienie dokumentacji
 - czas na planowanie operacji przeciwko Twoim celom
-- niedużych pieniędzy na [sprzęt](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) (wszystko powinno być dostępne w większości sklepów komputerowych)
+- niedużych pieniędzy na [sprzęt](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet) (wszystko powinno być dostępne w większości sklepów komputerowych)
 - partnera (jednego lub więcej) z [legitymacją](Kwestie-prawne) (a tym samym podobnymi uprawnieniami służbowymi) - w przypadku [większych realizacji](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)
 
 Więc o ile w przypadku dostępu do Pegasusa można mówić o wielkim szczęściu (a także o wielkich wymaganiach i oczekiwaniach ze strony przełożonych), o tyle o użyciu Funkcjonariusza decydujesz sam.
 
 ## Jeśli kopiowanie danych odbywa się przy wyłączonym Windows, to nie ma dostępu do udziałów sieciowych?
 
-Błąd. Funkcjonariusz wyposażony jest w system rozszerzeń zwanych [hookami](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories).
+Błąd. Funkcjonariusz wyposażony jest w system rozszerzeń zwanych [hookami](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Hooki).
 
 Hooki analizują każdą eksfiltrowaną partycję i **jeśli znajdą na niej określone pliki, mogą wyciągnąć z nich informacje (najczęściej dane dostępowe do różnego typu udziałów sieciowych) i przy ich użyciu dokonać eksfiltracji również tych udziałów sieciowych**.
 
@@ -72,7 +72,7 @@ Nie. Stworzyłem cały ten projekt z przyczyn czysto ideologicznych. Mam za co �
 
 - Funkcjonariusz, Funkcjonariusz Mobilny, oraz dołączona do nich dokumentacja, dostarczane są całkowicie za darmo, na [licencji open source](https://github.com/funkcjonariusz/projekt/blob/master/LICENSE)
 - cały kod źródłowy napisany jest w taki sposób, aby jak najbardziej ułatwić jego zrozumienie i weryfikację sposobu działania
-- dystrybucja [Linuxa](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) działająca pod spodem również jest dostarczana jako open source
-- jedyne za co płacisz to sprzęt komputerowy, przede wszystkim [dyski USB, najlepiej SSD](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) (oraz [inny sprzęt](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware) w przypadku Funkcjonariusza Mobilnego) - to wszystko kupujesz jednak osobno w dowolnym sklepie komputerowym
+- dystrybucja [Linuxa](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Kali-Linux) działająca pod spodem również jest dostarczana jako open source
+- jedyne za co płacisz to sprzęt komputerowy, przede wszystkim [dyski USB, najlepiej SSD](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet) (oraz [inny sprzęt](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware) w przypadku Funkcjonariusza Mobilnego) - to wszystko kupujesz jednak osobno w dowolnym sklepie komputerowym
 
 Natomiast chętnie przyjmę [wsparcie](Sponsoring), zarówno dla projektu Funkcjonariusz, jak i dla [innych moich projektów open source](https://github.com/sponsors/tomaszklim) - to jednak Twoja dobrowolna decyzja.
