@@ -33,3 +33,5 @@ Funkcjonariusz [obsługuje 4 najpopularniejsze metody szyfrowania dysków twardy
 Obsługa ta sprowadza się do automatyzacji wszystkich czynności związanych z szyfrowaniem, w tym automatyzacji znajdowania właściwego klucza - natomiast **nadal operator musi w jakiś sposób pozyskać i wgrać na swoje urządzenie listę kluczy szyfrujących**. W jaki sposób te klucze pozyska, to jest już "kuchnia policyjna".
 
 ## Materiały graficzne
+
+Pod [tym adresem](https://funkcjonariusz.com/download/presskit-v1.zip) znajdziesz paczkę z materiałami graficznymi do wykorzystania w artykułach.
