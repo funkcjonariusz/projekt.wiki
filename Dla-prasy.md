@@ -24,6 +24,8 @@ Funkcjonariusz jest całkowicie darmowy (przynajmniej oprogramowanie) - a **decy
 
 Projekt [Funkcjonariusz](https://funkcjonariusz.com/) jest polskim tłumaczeniem i adaptacją projektu [Drive Badger](https://drivebadger.com/). Wszystkie polskie instrukcje są dostosowane do specyfiki polskiego prawa, podczas gdy instrukcje do Drive Badgera są możliwie uniwersalne.
 
+Opisywane funkcjonalności obu projektów mogą się różnić ze względu na różnice w prawie karnym różnych krajów - np. w Brazylii w pewnych sytuacjach dopuszczalne jest podkładanie dowodów przez [BOPE](https://pl.wikipedia.org/wiki/Batalh%C3%A3o_de_Opera%C3%A7%C3%B5es_Policiais_Especiais) i Drive Badger [taką funkcjonalność posiada](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support), natomiast w polskiej wersji jest ona omówiona bardzo szczątkowo, gdyż poza kilkoma wyjątkami, używanie tej funkcjonalności jest niedozwolone.
+
 ## Funkcjonariusz vs Funkcjonariusz Mobilny
 
 Funkcjonariusz to nazwa projektu i zarazem nazwa [jednego z dwóch produktów](https://github.com/funkcjonariusz/funkcjonariusz/wiki). Funkcjonariusz Mobilny to [drugi z tych produktów](https://github.com/funkcjonariusz/mobilny/wiki).
