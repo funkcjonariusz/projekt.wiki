@@ -12,7 +12,7 @@ W połączeniu z art. 220 § 3 Kodeksu postępowania karnego, umożliwiającego 
 
 ## Funkcjonariusz vs Pegasus - z perspektywy rozwoju kariery
 
-Pegasus jest narzędziem bardzo drogim i ekskluzywnym - ma do niego dostęp tylko garstka osób. Na zostanie operatorem tego systemu trzeba sobie zasłużyć i jest to raczej zwieńczeniem wieloletniej kariery funkcjonariusza, niż szansą na jej rozwój.
+Pegasus jest narzędziem bardzo drogim i ekskluzywnym - ma do niego dostęp tylko garstka osób. Na zostanie operatorem tego systemu trzeba sobie zasłużyć i jest to raczej zwieńczenie wieloletniej kariery funkcjonariusza, niż szansa na jej rozwój.
 
 Funkcjonariusz jest całkowicie darmowy (przynajmniej oprogramowanie) - a decyzję o jego użyciu podejmują indywidualnie sami funkcjonariusze, chcąc podbić swoje wyniki w pracy i dopiero zasłużyć na awans. Arbitralny brak zgody przełożonych nie jest w stanie nikogo powstrzymać.
 
