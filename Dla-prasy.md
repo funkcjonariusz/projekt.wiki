@@ -16,3 +16,4 @@ Projekt [Funkcjonariusz](https://funkcjonariusz.com/) jest polskim tłumaczeniem
 
 ## Przewaga Funkcjonariusza nad Pegasusem z perspektywy szeregowego funkcjonariusza
 
+## Materiały graficzne
