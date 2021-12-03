@@ -12,7 +12,7 @@ Z przyczyn technicznych, projekt Funkcjonariusz jest podzielony na 2 osobne **pr
 Projekt [Funkcjonariusz](https://funkcjonariusz.com/) jest polskim tłumaczeniem projektu [Drive Badger](https://drivebadger.com/).
 Wszystkie [polskie instrukcje](https://github.com/funkcjonariusz/instrukcje/wiki) są dostosowane do [specyfiki polskiego prawa](Kwestie-prawne), a więc w szczególności są kompatybilne z art. 220 § 3 Kodeksu postępowania karnego.
 
-Oprócz nich, koniecznie przeyrzyj też [instrukcje w języku angielskim](https://github.com/drivebadger/fieldmanual/wiki) - są tam materiały generyczne, dotyczące każdego kraju.
+Oprócz nich, koniecznie przejrzyj też [instrukcje w języku angielskim](https://github.com/drivebadger/fieldmanual/wiki) - są tam materiały generyczne, dotyczące każdego kraju.
 
 W instrukcjach możesz spotkać się z dwoma nazwami produktów:
 
