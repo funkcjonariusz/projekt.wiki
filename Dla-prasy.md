@@ -10,7 +10,7 @@ Funkcjonariusz ma nieco inny cel: automatyzuje działania grupy funkcjonariuszy 
 
 W połączeniu z art. 220 § 3 Kodeksu postępowania karnego, umożliwiającego przeszukanie "na legitymację" (bez nakazu), Funkcjonariusz w praktyce daje polskim służbom możliwości porównywalne z Pegasusem - przynajmniej w zakresie przestępstw "białych kołnierzyków".
 
-## Funkcjonariusz vs Pegasus - z perspektywy kariery szeregowego funkcjonariusza
+## Funkcjonariusz vs Pegasus - z perspektywy rozwoju kariery
 
 Pegasus jest narzędziem bardzo drogim i ekskluzywnym - ma do niego dostęp tylko garstka osób. Na zostanie operatorem tego systemu trzeba sobie zasłużyć.
 
