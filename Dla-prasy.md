@@ -22,7 +22,7 @@ Projekt [Funkcjonariusz](https://funkcjonariusz.com/) jest polskim tłumaczeniem
 
 ## Funkcjonariusz vs Funkcjonariusz Mobilny
 
-Funkcjonariusz to nazwa projektu i zarazem nazwa jednego z dwóch produktów. Funkcjonariusz Mobilny to drugi z tych produktów.
+Funkcjonariusz to nazwa projektu i zarazem nazwa [jednego z dwóch produktów](https://github.com/funkcjonariusz/funkcjonariusz/wiki). Funkcjonariusz Mobilny to [drugi z tych produktów](https://github.com/funkcjonariusz/mobilny/wiki).
 
 Podział na 2 produkty wynika ze specyfiki technicznej - [tutaj](Pytania#czym-jest-projekt-funkcjonariusz) jest to opisane dokładniej.
 
