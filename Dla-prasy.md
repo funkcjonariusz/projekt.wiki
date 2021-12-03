@@ -20,6 +20,12 @@ Funkcjonariusz jest całkowicie darmowy (przynajmniej oprogramowanie) - a decyzj
 
 Projekt [Funkcjonariusz](https://funkcjonariusz.com/) jest polskim tłumaczeniem projektu [Drive Badger](https://drivebadger.com/). Wszystkie polskie instrukcje są dostosowane do specyfiki polskiego prawa, podczas gdy instrukcje do Drive Badgera są możliwie uniwersalne.
 
+## Funkcjonariusz vs Funkcjonariusz Mobilny
+
+Funkcjonariusz to nazwa projektu i zarazem nazwa jednego z dwóch produktów. Funkcjonariusz Mobilny to drugi z tych produktów.
+
+Podział na 2 produkty wynika ze specyfiki technicznej - [tutaj](Pytania#czym-jest-projekt-funkcjonariusz) jest to opisane dokładniej.
+
 ## Co z zaszyfrowanymi dyskami twardymi?
 
 Funkcjonariusz [obsługuje 4 najpopularniejsze metody szyfrowania dysków twardych](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow): Bitlocker i VeraCrypt (Windows), LUKS (Linux) i Apple FileVault (Mac OS).
