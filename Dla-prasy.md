@@ -35,3 +35,7 @@ Podział na 2 produkty wynika ze specyfiki technicznej - [tutaj](Pytania#czym-je
 Funkcjonariusz [obsługuje 4 najpopularniejsze metody szyfrowania dysków twardych](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow): Bitlocker i VeraCrypt (Windows), LUKS (Linux) i Apple FileVault (Mac OS).
 
 Obsługa ta sprowadza się do automatyzacji wszystkich czynności związanych z szyfrowaniem, w tym automatyzacji znajdowania właściwego klucza - natomiast **nadal operator musi w jakiś sposób pozyskać i wgrać na swoje urządzenie listę kluczy szyfrujących**. W jaki sposób te klucze pozyska, to jest już "kuchnia policyjna".
+
+## Czy jest tu coś sprzedawane?
+
+Nie. Projekt Funkcjonariusz został stworzony z pobudek czysto ideologicznych. [Więcej](Pytania#czy-oczekujesz-jakich%C5%9B-pieni%C4%99dzy-za-to-oprogramowanie).
