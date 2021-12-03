@@ -22,7 +22,7 @@ Funkcjonariusz jest całkowicie darmowy (przynajmniej oprogramowanie) - a **decy
 
 ## Funkcjonariusz vs Drive Badger
 
-Projekt [Funkcjonariusz](https://funkcjonariusz.com/) jest polskim tłumaczeniem projektu [Drive Badger](https://drivebadger.com/). Wszystkie polskie instrukcje są dostosowane do specyfiki polskiego prawa, podczas gdy instrukcje do Drive Badgera są możliwie uniwersalne.
+Projekt [Funkcjonariusz](https://funkcjonariusz.com/) jest polskim tłumaczeniem i adaptacją projektu [Drive Badger](https://drivebadger.com/). Wszystkie polskie instrukcje są dostosowane do specyfiki polskiego prawa, podczas gdy instrukcje do Drive Badgera są możliwie uniwersalne.
 
 ## Funkcjonariusz vs Funkcjonariusz Mobilny
 
