@@ -6,9 +6,9 @@ Platforma do eksfiltracji danych - czyli kopiowania danych z czyjegoś komputera
 
 Pegasus umożliwia zdalną infekcję i kontrolę telefonu. Funkcjonariusz nie.
 
-Funkcjonariusz ma nieco inny cel: automatyzuje działania grupy funkcjonariuszy (np. policji) w trakcie przeszukania. Ogranicza średnio o 95% czas pozyskanie danych z jednego komputera (telefonu, aparatu) - a więc ta sama grupa w tym samym czasie jest w stanie pozyskać dane z ok. 20x więcej komputerów, niż standardowym trybem, aby później móc te dane w spokoju przeanalizować w innym miejscu.
+Funkcjonariusz ma nieco inny cel: automatyzuje działania grupy funkcjonariuszy (np. policji) w trakcie przeszukania. Ogranicza średnio o 95% czas pozyskania danych z jednego komputera (telefonu, aparatu) - a więc ta sama grupa realizacyjna w tym samym czasie jest w stanie pozyskać dane z ok. 20x więcej komputerów, niż standardowym trybem, aby później móc te dane w spokoju analizować w innym miejscu.
 
-W połączeniu z art. 220 § 3 Kodeksu postępowania karnego, umożliwiającego przeszukanie "na legitymację" (bez nakazu), Funkcjonariusz w praktyce daje polskim służbom możliwości porównywalne z Pegasusem - przynajmniej w zakresie przestępstw "białych kołnierzyków".
+W połączeniu z art. 220 § 3 Kodeksu postępowania karnego, umożliwiającego przeszukanie "na legitymację" (bez nakazu), Funkcjonariusz w praktyce daje polskim służbom możliwości porównywalne z Pegasusem - przynajmniej w zakresie przestępczości "białych kołnierzyków".
 
 ## Funkcjonariusz vs Pegasus - z perspektywy rozwoju kariery
 
