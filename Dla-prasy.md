@@ -20,4 +20,10 @@ Funkcjonariusz jest całkowicie darmowy (przynajmniej oprogramowanie) - a decyzj
 
 Projekt [Funkcjonariusz](https://funkcjonariusz.com/) jest polskim tłumaczeniem projektu [Drive Badger](https://drivebadger.com/). Wszystkie polskie instrukcje są dostosowane do specyfiki polskiego prawa, podczas gdy instrukcje do Drive Badgera są możliwie uniwersalne.
 
+## Co z zaszyfrowanymi dyskami twardymi?
+
+Funkcjonariusz [obsługuje 4 metody szyfrowania dysków twardych](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow): Bitlocker i VeraCrypt (Windows), LUKS (Linux) i Apple FileVault (Mac OS).
+
+Obsługa ta sprowadza się do automatyzacji wszystkich czynności związanych z szyfrowaniem - natomiast **nadal operator musi w jakiś sposób pozyskać i wgrać na swoje urządzenie listę kluczy szyfrujących**. W jaki sposób te klucze pozyska, to jest już "kuchnia policyjna".
+
 ## Materiały graficzne
