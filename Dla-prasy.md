@@ -38,4 +38,4 @@ Obsługa ta sprowadza się do automatyzacji wszystkich czynności związanych z 
 
 ## Czy jest tu coś sprzedawane?
 
-Nie. Projekt Funkcjonariusz został stworzony z pobudek czysto ideologicznych. [Więcej](Pytania#czy-oczekujesz-jakich%C5%9B-pieni%C4%99dzy-za-to-oprogramowanie).
+Nie. Projekt Funkcjonariusz został stworzony z pobudek czysto ideologicznych. Cały kod źródłowy i dokumentacja są udostępniane całkowicie za darmo. [Więcej](Pytania#czy-oczekujesz-jakich%C5%9B-pieni%C4%99dzy-za-to-oprogramowanie).
