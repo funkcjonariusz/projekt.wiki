@@ -62,9 +62,9 @@ Obecnie dostępne hooki analizują:
 
 ## Czy Funkcjonariusz nadaje się do podkładania dowodów?
 
-Główną funkcjonalnością Funkcjonariusza jest eksfiltracja danych - jednakże **ma on również możliwość modyfikacji podłączanych systemów plików**: tworzenia plików i katalogów, zapisywania danych, zmian nazw, kasowania itd. Oczywiście pod warunkiem, że dane urządzenie i sam system plików pozwalają na zapis.
+Główną funkcjonalnością Funkcjonariusza jest eksfiltracja danych - jednakże **ma on również [możliwość modyfikacji podłączanych systemów plików](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Modyfikacja-systemu-plikow)**: tworzenia plików i katalogów, zapisywania danych, zmian nazw, kasowania itd. Oczywiście pod warunkiem, że dane urządzenie i sam system plików pozwalają na zapis.
 
-Funkcjonalność ta nazywa się ["filesystem injection"](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) i jest realizowana przez rozszerzenia zwane "injectorami". W repozytorium [injectors-playground](https://github.com/drivebadger/injectors-playground) znajdziesz przykłady injectorów z komentarzami opisującymi ich sposób działania.
+Funkcjonalność ta jest realizowana przez rozszerzenia zwane "injectorami". W repozytorium [injectors-playground](https://github.com/drivebadger/injectors-playground) znajdziesz przykłady injectorów z komentarzami opisującymi ich sposób działania.
 
 ## Czy oczekujesz jakichś pieniędzy za to oprogramowanie?
 
