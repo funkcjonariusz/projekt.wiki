@@ -14,7 +14,7 @@ Jeśli chcesz przekazać pieniądze, możesz to zrobić [bezpośrednio na tej st
 
 ## Chcesz przekazać sprzęt komputerowy?
 
-Jak się prawdopodobnie zdążyłeś już zorientować, [proces rozruchu](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Proces-rozruchu-komputera) komputera różni się pomiędzy poszczególnymi producentami, a czasem nawet modelami. Jednym z największych kosztów projektu Funkcjonariusz są zakupy [kolejnych komputerów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Komputery-testowe), aby móc je przetestować, w razie potrzeby dostosowując projekt do wymysłów producenta, oraz [udokumentować potencjalne problemy](https://github.com/drivebadger/drivebadger/wiki/Troubleshooting) - tak aby Funkcjonariusz był faktycznie przydatny dla funkcjonariuszy różnych służb, a nie tylko dla specjalistów IT.
+Jak się prawdopodobnie zdążyłeś już zorientować, [proces rozruchu](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Proces-rozruchu-komputera) komputera różni się pomiędzy poszczególnymi producentami, a czasem nawet modelami. Jednym z największych kosztów projektu Funkcjonariusz są zakupy [kolejnych komputerów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Komputery-testowe), aby móc je przetestować, w razie potrzeby dostosowując projekt do wymysłów producenta, oraz [udokumentować potencjalne problemy](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Rozwiazywanie-problemow) - tak aby Funkcjonariusz był faktycznie przydatny dla funkcjonariuszy różnych służb, a nie tylko dla specjalistów IT.
 
 Jeśli nie możesz lub nie chcesz przekazywać pieniędzy, możesz przekazywać nam sprzęt komputerowy - również ten zużyty i wycofywany z użytku w Twojej firmie.
 
