@@ -7,7 +7,7 @@
 ## Wrzesień 2021
 
 - dodany mechanizm "filesystem injection" (umożliwiający wprowadzanie do eksfiltrowanych systemów plików zmian w locie), razem z [dokumentacją](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Modyfikacja-systemu-plikow) i [przykładami użycia](https://github.com/drivebadger/injectors-playground)
-- przeniesione ze starych wersji produktów stare [sterowniki wyświetlaczy](https://github.com/drivebadger/mobilebadger/wiki/Events-display) dla Funkcjonariusza Mobilnego (Mobile Badgera) - tym razem w formie [osobnego repozytorium](https://github.com/drivebadger/ext-mobile-drivers), aby do głównego repozytorium nie pakować zależności na różnych, potencjalnie niekompatybilnych licencjach
+- przeniesione ze starych wersji produktów stare [sterowniki wyświetlaczy](https://github.com/funkcjonariusz/mobilny/wiki/Przechowywanie-danych) dla Funkcjonariusza Mobilnego (Mobile Badgera) - tym razem w formie [osobnego repozytorium](https://github.com/drivebadger/ext-mobile-drivers), aby do głównego repozytorium nie pakować zależności na różnych, potencjalnie niekompatybilnych licencjach
 
 ## Sierpień 2021
 
