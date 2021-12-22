@@ -1,3 +1,8 @@
+## Grudzień 2021
+
+- ukończone tłumaczenie na język polski wszystkich stron Wiki dla Funkcjonariusza
+
+
 ## Październik 2021
 
 - uruchomiony projekt [Funkcjonariusz](https://funkcjonariusz.com/), czyli pierwszy z projektów adaptujących Drive Badgera do realiów konkretnych krajów
