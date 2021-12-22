@@ -45,7 +45,7 @@ Z drugiej strony, Funkcjonariusz to projekt open source, w pełni darmowy, któr
 - czas na przeczytanie i zrozumienie dokumentacji
 - czas na planowanie operacji przeciwko Twoim celom
 - niedużych pieniędzy na [sprzęt](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet) (wszystko powinno być dostępne w większości sklepów komputerowych)
-- partnera (jednego lub więcej) z [legitymacją](Kwestie-prawne) (a tym samym podobnymi uprawnieniami służbowymi) - w przypadku [większych realizacji](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)
+- partnera (jednego lub więcej) z [legitymacją](Kwestie-prawne) (a tym samym podobnymi uprawnieniami służbowymi) - w przypadku [większych realizacji](https://github.com/funkcjonariusz/instrukcje/wiki/Planowanie-eksfiltracji-danych-z-wielkiej-firmy)
 
 Więc o ile w przypadku dostępu do Pegasusa można mówić o wielkim szczęściu (a także o wielkich wymaganiach i oczekiwaniach ze strony przełożonych), o tyle o użyciu Funkcjonariusza decydujesz sam.
 
