@@ -1,6 +1,6 @@
 ## Czym jest projekt Funkcjonariusz?
 
-[Funkcjonariusz](https://funkcjonariusz.com/) to platforma do ukrytej eksfiltracji danych - czyli do **kopiowania danych z czyjegoś komputera lub telefonu na Twoje urządzenie USB.** Najczęściej bez wiedzy i/lub zgody właściciela, w dyskretny sposób.
+Funkcjonariusz to platforma do ukrytej eksfiltracji danych - czyli do **kopiowania danych z czyjegoś komputera lub telefonu na Twoje urządzenie USB.** Najczęściej bez wiedzy i/lub zgody właściciela, w dyskretny sposób.
 
 Z przyczyn technicznych, projekt Funkcjonariusz jest podzielony na 2 osobne **produkty** - współdzielące ten sam [kod źródłowy](https://github.com/drivebadger/drivebadger), ale uruchamiane w inny sposób:
 
@@ -9,14 +9,14 @@ Z przyczyn technicznych, projekt Funkcjonariusz jest podzielony na 2 osobne **pr
 
 ## Funkcjonariusz vs Drive Badger
 
-Projekt [Funkcjonariusz](https://funkcjonariusz.com/) jest polskim tłumaczeniem projektu [Drive Badger](https://drivebadger.com/).
+Projekt Funkcjonariusz jest polskim tłumaczeniem projektu [Drive Badger](https://drivebadger.com/).
 Wszystkie [polskie instrukcje](https://github.com/funkcjonariusz/instrukcje/wiki) są dostosowane do [specyfiki polskiego prawa](Kwestie-prawne), a więc w szczególności są kompatybilne z art. 220 § 3 Kodeksu postępowania karnego.
 
 Oprócz nich, koniecznie przejrzyj też [instrukcje w języku angielskim](https://github.com/drivebadger/fieldmanual/wiki) - są tam materiały generyczne, dotyczące każdego kraju.
 
 W instrukcjach możesz spotkać się z dwoma nazwami produktów:
 
-- [Drive Badger](https://github.com/drivebadger/drivebadger/wiki) - polski odpowiednik to po prostu [Funkcjonariusz](https://github.com/funkcjonariusz/funkcjonariusz/wiki)
+- [Drive Badger](https://github.com/drivebadger/drivebadger/wiki) - polski odpowiednik to po prostu Funkcjonariusz
 - [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) - polski odpowiednik to [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki)
 
 ## Po co mi Funkcjonariusz, skoro mogę zrobić to ręcznie albo prostym skryptem?
