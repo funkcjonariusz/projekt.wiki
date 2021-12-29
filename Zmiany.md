@@ -1,5 +1,6 @@
 ## Grudzień 2021
 
+- zawartość wszystkich Wiki z Githuba jest od teraz zamapowana jako artykuły na stronie projektu
 - ukończone tłumaczenie na język polski wszystkich stron Wiki dla Funkcjonariusza (z analogicznym podziałem na 4 osobne Wiki: [instrukcje operacyjne](https://github.com/funkcjonariusz/instrukcje/wiki), [produkt główny](https://github.com/funkcjonariusz/funkcjonariusz/wiki), [wersja mobilna](https://github.com/funkcjonariusz/mobilny/wiki), [sprawy związane z całością projektu](https://github.com/funkcjonariusz/projekt/wiki))
 
 
