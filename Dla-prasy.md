@@ -8,7 +8,7 @@ Platforma do eksfiltracji danych - czyli kopiowania danych z czyjegoś komputera
 
 ## Funkcjonariusz vs Pegasus
 
-Pegasus umożliwia zdalną infekcję i kontrolę telefonu. Funkcjonariusz nie.
+Pegasus umożliwia [zdalną infekcję i kontrolę telefonu](https://github.com/funkcjonariusz/instrukcje/wiki/Czy-Funkcjonariusz-jest-w-stanie-zastapic-Pegasusa). Funkcjonariusz nie.
 
 Funkcjonariusz ma nieco inny cel: automatyzuje działania grupy funkcjonariuszy (np. policji) w trakcie przeszukania. Ogranicza średnio o 95% czas pozyskania danych z jednego komputera (telefonu, aparatu) - a więc ta sama grupa realizacyjna w tym samym czasie jest w stanie pozyskać dane z ok. 20x więcej komputerów, niż standardowym trybem, aby później móc te dane w spokoju analizować w innym miejscu.
 
