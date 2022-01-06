@@ -24,7 +24,7 @@
 ## Lipiec 2021
 
 - dodane wsparcie dla Windows 11
-- dodane nowe narzędzie [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/mobilny/wiki) (Mobile Badger), działające na Raspberry Pi lub dowolnym komputerze z Debianem/Ubuntu - używa ono tej samej [konfiguracji](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja) i [hooków](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Hooki), obsługując:
+- dodane nowe narzędzie [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Funkcjonariusz-Mobilny) (Mobile Badger), działające na Raspberry Pi lub dowolnym komputerze z Debianem/Ubuntu - używa ono tej samej [konfiguracji](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Konfiguracja) i [hooków](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Hooki), obsługując:
   - urządzenia MTP: telefony, tablety itp.
   - urządzenia PTP: aparaty cyfrowe, niektóre telefony itp.
   - pen drive'y i dyski zewnętrzne USB (jeśli ich eksfiltracja w normalnym trybie [jest niemożliwa](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(popsute-porty-USB)))
