@@ -30,8 +30,6 @@ Opisywane funkcjonalności obu projektów mogą się różnić ze względu na r�
 
 Funkcjonariusz to nazwa projektu i zarazem nazwa głównego z dwóch produktów. Funkcjonariusz Mobilny to [drugi z tych produktów](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Funkcjonariusz-Mobilny).
 
-Podział na 2 produkty wynika ze specyfiki technicznej - [tutaj](Pytania#czym-jest-projekt-funkcjonariusz) jest to opisane dokładniej.
-
 ## Co z zaszyfrowanymi dyskami twardymi?
 
 Funkcjonariusz [obsługuje 4 najpopularniejsze metody szyfrowania dysków twardych](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Szyfrowanie-dyskow): Bitlocker i VeraCrypt (Windows), LUKS (Linux) i Apple FileVault (Mac OS).
