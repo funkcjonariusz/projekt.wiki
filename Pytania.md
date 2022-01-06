@@ -47,7 +47,7 @@ Z drugiej strony, Funkcjonariusz to projekt open source, w pełni darmowy, któr
 - niedużych pieniędzy na [sprzęt](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Polecany-sprzet) (wszystko powinno być dostępne w większości sklepów komputerowych)
 - partnera (jednego lub więcej) z [legitymacją](Kwestie-prawne) (a tym samym podobnymi uprawnieniami służbowymi) - w przypadku [większych realizacji](https://github.com/funkcjonariusz/instrukcje/wiki/Planowanie-eksfiltracji-danych-z-wielkiej-firmy)
 
-Więc o ile w przypadku dostępu do Pegasusa można mówić o wielkim szczęściu (a także o wielkich wymaganiach i oczekiwaniach ze strony przełożonych), o tyle o użyciu Funkcjonariusza decydujesz sam.
+Więc o ile w przypadku dostępu do Pegasusa można mówić o wielkim szczęściu (a także o wielkich wymaganiach i oczekiwaniach ze strony przełożonych), o tyle o użyciu Funkcjonariusza [decydujesz sam](https://github.com/funkcjonariusz/instrukcje/wiki/Czy-Funkcjonariusz-jest-w-stanie-zastapic-Pegasusa).
 
 ## Jeśli kopiowanie danych odbywa się przy wyłączonym Windows, to nie ma dostępu do udziałów sieciowych?
 
