@@ -1,3 +1,8 @@
+## Styczeń 2022
+
+- dodane repozytorium [deployment-scripts](https://github.com/drivebadger/deployment-scripts), a w nim pierwsza wersja skryptów do konfiguracji dysków z Funkcjonariuszem [na większą skalę](https://github.com/funkcjonariusz/instrukcje/wiki/Planowanie-eksfiltracji-danych-z-wielkiej-firmy)
+
+
 ## Grudzień 2021
 
 - zawartość wszystkich Wiki z Githuba jest od teraz zamapowana jako artykuły na stronie projektu
