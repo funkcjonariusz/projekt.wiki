@@ -36,8 +36,7 @@ Sprzęt nie musi być nowy i może nosić wyraźne oznaki użytkowania, byle jak
 
 Mój adres to:
 ```
-Tomasz Klim
-Klim Baron Business Solutions Sp. o.o.
+Tomasz Klim Payload.pl
 ul. Święty Marcin 29/8
 61-806 Poznań
 ```
