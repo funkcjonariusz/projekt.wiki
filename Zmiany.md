@@ -1,6 +1,6 @@
 ## Luty 2022
 
-- przebudowany schemat podziału [reguł wykluczających](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Regu%C5%82y-wykluczaj%C4%85ce) na grupy funkcjonalne (i tym samym repozytoria) - duże zmiany w 3 z 8 dotychczasowych repozytoriów, oraz wprowadzenie 5 nowych - nowy podział skupia się na przypadkach użycia (np. obróbka filmów to inny przypadek niż po prostu ich oglądanie), zamiast tylko na kategoriach oprogramowania, dzięki temu użytkownicy mogą dużo łatwiej forkować obecne repozytoria i utrzymywać własne, dodatkowe reguły
+- przebudowany schemat podziału [reguł wykluczających](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Regu%C5%82y-wykluczaj%C4%85ce) na grupy funkcjonalne (i tym samym repozytoria) - duże zmiany w 3 z 8 dotychczasowych repozytoriów, oraz wprowadzenie 5 nowych - nowy podział skupia się na przypadkach użycia (np. obróbka filmów to zupełnie inny przypadek niż po prostu ich oglądanie), zamiast tylko na kategoriach oprogramowania, dzięki temu użytkownicy mogą dużo łatwiej forkować obecne repozytoria i utrzymywać własne, dodatkowe reguły (a także łatwiej tworzyć różne profile konfiguracyjne, dedykowane pod różne działy atakowanej firmy - np. osobne profile dla programistów, osobne dla grafików komputerowych itd.)
 
 
 ## Styczeń 2022
