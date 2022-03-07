@@ -15,8 +15,8 @@ Poniżej tabela pokazuje, co dokładnie mamy do oddania (będzie aktualizowana w
 
 | Typ     | Model   | CPU           | GB RAM | Komentarze |
 | ------- | ------- | ------------- | ------ | ---------- |
-| laptop  | Dell Inspiron 1545 | Pentium T4400 | 3 | urwany port LAN (Wifi działa) |
-|  | HP Compaq 8510p | Core 2 Duo T7700 | 2/4 | widoczne intensywne zużycie ale 100% sprawny |
+| laptop  | Dell Inspiron 1545 | Pentium T4400 | 3 | brak napędu DVD, urwany port LAN (Wifi działa) |
+|  | HP Compaq 8510p | Core 2 Duo T7700 | 2/4 | napęd DVD nie działa, widoczne intensywne zużycie ale 100% sprawny |
 |  | Intel Classmate PC | Atom N450 | 2 |  |
 | cienki klient | Asus Eee Box B202 | Atom N270 | 1 | brak klapki od baterii |
 |  | Dell OptiPlex FX160 | Atom 230 | 1 |  |
@@ -24,7 +24,7 @@ Poniżej tabela pokazuje, co dokładnie mamy do oddania (będzie aktualizowana w
 |  | HP ThinClient T5740 | Atom N280 | 1 | |
 |  | HP ThinClient T5740e | Atom N280 | 1 |  |
 | desktop | Dell OptiPlex 780 | Core 2 Duo E8400 | 4 |  |
-|  | Dell OptiPlex 7010 | Core i3-3220 | 4 |  |
-|  | Dell OptiPlex 9010 | Core i7-3770 | 16 | lekko uszkodzony port LAN (problem pojawia się po 2-3 tygodniach ciągłego uruchomienia, odłączenie zasilania na weekend załatwia sprawę) |
+|  | Dell OptiPlex 7010 | Core i3-3220 | 4 | brak napędu DVD |
+|  | Dell OptiPlex 9010 | Core i7-3770 | 16 | brak napędu DVD, lekko uszkodzony port LAN (problem pojawia się po 2-3 tygodniach ciągłego uruchomienia, odłączenie zasilania na weekend załatwia sprawę) |
 | składak | Asus P8H67-M PRO Rev3.0 | Core i5-2405S | brak | obudowa Chieftec CS-03B-B z dedykowanym zasilaczem 300W, dużo miejsca w środku |
 | NAS | QNAP TS-410 | ARM Marvell 6281 | 256 MB |  |
