@@ -9,14 +9,20 @@ Poniżej tabela pokazuje, co dokładnie mamy do oddania (będzie aktualizowana w
 - ma służyć pomocy dla uchodźców
 - odbiór osobisty z centrum Poznania
 - odbiór najwcześniej na trzeci dzień roboczy po uzgodnieniu
-- brak dysków twardych - należy dołożyć i poinstalować systemy we własnym zakresie
 
 ## Lista komputerów
 
+Szczegóły odnośnie stanu technicznego:
+- brak dysków twardych - należy dołożyć i poinstalować systemy we własnym zakresie
+- brak napędów DVD, a jeśli są, to nie działają lub ledwo działają
+- zasilacze wszędzie są, najczęściej oryginalne
+- baterie w laptopach niesprawne
+- pozostałe uwagi w komentarzach
+
 | Typ     | Model   | CPU           | GB RAM | Komentarze |
 | ------- | ------- | ------------- | ------ | ---------- |
-| laptop  | Dell Inspiron 1545 | Pentium T4400 | 3 | brak napędu DVD, urwany port LAN (Wifi działa) |
-|  | HP Compaq 8510p | Core 2 Duo T7700 | 2/4 | napęd DVD nie działa, widoczne intensywne zużycie ale 100% sprawny |
+| laptop  | Dell Inspiron 1545 | Pentium T4400 | 3 | urwany port LAN (Wifi działa), DVD działa ledwo |
+|  | HP Compaq 8510p | Core 2 Duo T7700 | 2/4 | widoczne intensywne zużycie, DVD działa ledwo |
 |  | Intel Classmate PC | Atom N450 | 2 |  |
 | cienki klient | Asus Eee Box B202 | Atom N270 | 1 | brak klapki od baterii |
 |  | Dell OptiPlex FX160 | Atom 230 | 1 |  |
