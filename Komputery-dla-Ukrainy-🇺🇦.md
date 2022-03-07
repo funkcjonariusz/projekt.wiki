@@ -25,5 +25,5 @@ Poniżej tabela pokazuje, co dokładnie mamy do oddania (będzie aktualizowana w
 |  | HP ThinClient T5740e | Atom N280 | 1 |  |
 | desktop | Dell OptiPlex 780 | Core 2 Duo E8400 | 4 |  |
 |  | Dell OptiPlex 7010 | Core i3-3220 | 4 |  |
-|  | Dell OptiPlex 9010 | Core i7-3770 | 16 | popsuty port LAN (problem występuje po 2-3 tygodniach ciągłego zasilania, odłączenie zasilania na weekend załatwia sprawę) |
+|  | Dell OptiPlex 9010 | Core i7-3770 | 16 | lekko uszkodzony port LAN (problem pojawia się po 2-3 tygodniach ciągłego uruchomienia, odłączenie zasilania na weekend załatwia sprawę) |
 | składak | Asus P8H67-M PRO Rev3.0 | Core i5-2405S | brak | obudowa Chieftec CS-03B-B z dedykowanym zasilaczem 300W, dużo miejsca w środku |
