@@ -17,10 +17,10 @@ Poniżej tabela pokazuje, co dokładnie mamy do oddania (będzie aktualizowana w
 | ------- | ------- | ------------- | ------ | ---------- |
 | laptop  | Dell Inspiron 1545 | Pentium T4400 | 3 | urwany port LAN (Wifi działa) |
 |  | HP Compaq 8510p | Core 2 Duo T7700 | 2/4 | widoczne intensywne zużycie ale 100% sprawny |
-|  | Intel Classmate PC | Atom N450 | 1 |  |
+|  | Intel Classmate PC | Atom N450 | 2 |  |
 | cienki klient | Asus Eee Box B202 | Atom N270 | 1 | brak klapki od baterii |
 |  | Dell OptiPlex FX160 | Atom 230 | 1 |  |
-|  | HP ThinClient T510 | VIA Eden X2 | 1 | w którymś z HP ThinClientów jest karta CF i zainstalowany Windows 7 Embedded (do pracy jako klient zdalnego pulpitu w zupełności wystarcza) |
+|  | HP ThinClient T510 | VIA Eden X2 | 1 | w środku karta CF i zainstalowany Windows 7 Embedded (do pracy jako klient zdalnego pulpitu w zupełności wystarcza) |
 |  | HP ThinClient T5740 | Atom N280 | 1 | |
 |  | HP ThinClient T5740e | Atom N280 | 1 |  |
 | desktop | Dell OptiPlex 780 | Core 2 Duo E8400 | 4 |  |
