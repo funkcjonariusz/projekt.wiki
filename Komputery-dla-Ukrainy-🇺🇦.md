@@ -1,0 +1,29 @@
+W obliczu tragedii na Ukrainie, w [Payload.pl](https://payload.pl/) pomagamy w każdy sposób, w jaki umiemy i możemy:
+- finansowo
+- udostępniając prywatne znajomości
+- przyłączając się do [presji na Rosję](https://payload.pl/pomoc-dla-ukrainy/)
+
+Wiemy że uchodźcom, jak i instytucjom pomocowym brakuje właściwie wszystkiego, dlatego odłączyliśmy kilkanaście komputerów od naszego środowiska testowego i chętnie przekażemy je dla takich instytucji.
+
+Poniżej tabela, co dokładnie mamy do oddania (będzie aktualizowana w miarę przekazywania). Sprzęt jest oddawany całkowicie za darmo, pod czterema warunkami:
+- ma służyć pomocy dla uchodźców
+- odbiór osobisty z centrum Poznania
+- odbiór najwcześniej na trzeci dzień roboczy po uzgodnieniu
+- brak dysków twardych - należy dołożyć i poinstalować systemy we własnym zakresie
+
+## Lista komputerów
+
+| Typ     | Model   | CPU           | GB RAM | Komentarze |
+| ------- | ------- | ------------- | ------ | ---------- |
+| laptop  | Dell Inspiron 1545 | Pentium T4400 | 3 | urwany port LAN (Wifi działa) |
+|  | HP Compaq 8510p | Core 2 Duo T7700 | 2/4 | widoczne intensywne zużycie ale 100% sprawny |
+|  | Intel Classmate PC | Atom N450 | 1 |  |
+| cienki klient | Asus Eee Box B202 | Atom N270 | 1 | brak klapki od baterii |
+|  | Dell OptiPlex FX160 | Atom 230 | 1 |  |
+|  | HP ThinClient T510 | VIA Eden X2 | 1 | w którymś z HP ThinClientów jest karta CF i zainstalowany Windows 7 Embedded (do pracy jako klient zdalnego pulpitu w zupełności wystarcza) |
+|  | HP ThinClient T5740 | Atom N280 | 1 | |
+|  | HP ThinClient T5740e | Atom N280 | 1 |  |
+| desktop | Dell OptiPlex 780 | Core 2 Duo E8400 | 4 |  |
+|  | Dell OptiPlex 7010 | Core i3-3220 | 4 |  |
+|  | Dell OptiPlex 9010 | Core i7-3770 | 16 | popsuty port LAN (problem występuje po 2-3 tygodniach ciągłego zasilania, odłączenie zasilania na weekend załatwia sprawę) |
+| składak | Asus P8H67-M PRO Rev3.0 | Core i5-2405S | brak | obudowa Chieftec CS-03B-B z dedykowanym zasilaczem 300W, dużo miejsca w środku |
