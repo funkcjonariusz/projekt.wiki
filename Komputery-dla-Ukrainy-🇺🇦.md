@@ -5,7 +5,7 @@ W obliczu tragedii na Ukrainie, w [Payload.pl](https://payload.pl/) pomagamy w k
 
 Wiemy że uchodźcom, jak i instytucjom pomocowym brakuje właściwie wszystkiego, dlatego odłączyliśmy kilkanaście komputerów od naszego środowiska testowego i chętnie przekażemy je dla takich instytucji.
 
-Poniżej tabela pokazuje, co dokładnie mamy do oddania (będzie aktualizowana w miarę przekazywania). Sprzęt jest oddawany całkowicie za darmo, pod czterema warunkami:
+Poniżej tabela pokazuje, co dokładnie mamy do oddania (będzie aktualizowana w miarę przekazywania). Sprzęt jest oddawany całkowicie za darmo, pod trzema warunkami:
 - ma służyć pomocy dla uchodźców
 - odbiór osobisty z centrum Poznania
 - odbiór najwcześniej na trzeci dzień roboczy po uzgodnieniu
