@@ -15,7 +15,7 @@ Poniżej tabela pokazuje, co dokładnie mamy do oddania (będzie aktualizowana w
 Szczegóły odnośnie stanu technicznego:
 - brak dysków twardych - należy dołożyć i poinstalować systemy we własnym zakresie
 - brak napędów DVD, a jeśli są, to nie działają lub ledwo działają
-- zasilacze wszędzie są, najczęściej oryginalne
+- zasilacze wszędzie są i działają, najczęściej oryginalne
 - baterie w laptopach niesprawne
 - pozostałe uwagi w komentarzach
 
