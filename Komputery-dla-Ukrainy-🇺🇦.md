@@ -13,7 +13,7 @@ Poniżej tabela pokazuje, co dokładnie mamy do oddania (będzie aktualizowana w
 ## Lista komputerów
 
 Szczegóły odnośnie stanu technicznego:
-- poza wprost opisanymi brakami, **ten sprzęt jest w pełni sprawny**
+- poza wprost opisanymi problemami, **ten sprzęt jest w pełni sprawny**
 - brak dysków twardych - należy dołożyć i poinstalować systemy we własnym zakresie
 - brak napędów DVD, a jeśli są, to nie działają lub ledwo działają
 - zasilacze wszędzie są i działają, najczęściej oryginalne
@@ -32,6 +32,6 @@ Szczegóły odnośnie stanu technicznego:
 |  | HP ThinClient T5740e | Atom N280 | 1 |  |
 | desktop | Dell OptiPlex 780 | Core 2 Duo E8400 | 4 |  |
 |  | Dell OptiPlex 7010 | Core i3-3220 | 4 | brak napędu DVD |
-|  | Dell OptiPlex 9010 | Core i7-3770 | 16 | brak napędu DVD, defekt portu LAN (problem pojawia się po 2-3 tygodniach ciągłego uruchomienia, całkowite odłączenie zasilania na weekend załatwia sprawę - reboot niestety nie wystarcy) |
+|  | Dell OptiPlex 9010 | Core i7-3770 | 16 | brak napędu DVD, defekt portu LAN (problem pojawia się po 2-3 tygodniach ciągłego uruchomienia, całkowite odłączenie zasilania na weekend załatwia sprawę - reboot niestety nie wystarczy) |
 | składak | Asus P8H67-M PRO Rev3.0 | Core i5-2405S | brak | obudowa Chieftec CS-03B-B z dedykowanym zasilaczem 300W, dużo miejsca w środku |
 | NAS | QNAP TS-410 | ARM Marvell 6281 | 256 MB |  |
