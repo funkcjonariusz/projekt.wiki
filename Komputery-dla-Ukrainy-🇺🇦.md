@@ -14,9 +14,8 @@ Poniżej tabela pokazuje, co dokładnie mamy do oddania (będzie aktualizowana w
 
 Szczegóły odnośnie stanu technicznego:
 - poza wprost opisanymi problemami, **ten sprzęt jest w pełni sprawny**
-- brak dysków twardych - należy dołożyć i poinstalować systemy we własnym zakresie
-- brak napędów DVD, a jeśli są, to nie działają lub ledwo działają
-- zasilacze wszędzie są i działają, najczęściej oryginalne
+- **brak dysków twardych** - należy dołożyć i poinstalować systemy we własnym zakresie
+- **zasilacze wszędzie są i działają**, najczęściej oryginalne
 - pozostałe uwagi w komentarzach
 
 | Typ     | Model   | CPU           | GB RAM | Komentarze |
