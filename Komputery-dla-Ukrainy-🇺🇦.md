@@ -17,14 +17,13 @@ Szczegóły odnośnie stanu technicznego:
 - brak dysków twardych - należy dołożyć i poinstalować systemy we własnym zakresie
 - brak napędów DVD, a jeśli są, to nie działają lub ledwo działają
 - zasilacze wszędzie są i działają, najczęściej oryginalne
-- baterie w laptopach niesprawne
 - pozostałe uwagi w komentarzach
 
 | Typ     | Model   | CPU           | GB RAM | Komentarze |
 | ------- | ------- | ------------- | ------ | ---------- |
-| laptop  | Dell Inspiron 1545 | Pentium T4400 | 3 | urwany port LAN (ale Wifi działa), DVD działa ledwo |
-|  | HP Compaq 8510p | Core 2 Duo T7700 | 4 | widoczne intensywne zużycie, DVD działa ledwo |
-|  | Intel Classmate PC | Atom N450 | 2 |  |
+| laptop  | Dell Inspiron 1545 | Pentium T4400 | 3 | urwany port LAN (ale Wifi działa), DVD działa ledwo, bateria kompletnie niesprawna |
+|  | HP Compaq 8510p | Core 2 Duo T7700 | 4 | widoczne intensywne zużycie, DVD działa ledwo, bateria niesprawna (trzyma kilkadziesiąt sekund, wystarczy aby przepiąć szybko kabel zasilający, ale tylko tyle) |
+|  | Intel Classmate PC | Atom N450 | 2 | bateria starcza na nie dłużej iż 40 minut |
 | cienki klient | Asus Eee Box B202 | Atom N270 | 1 | brak klapki od dysku, trzeba podkleić taśmą itp. |
 |  | Dell OptiPlex FX160 | Atom 230 | 1 |  |
 |  | HP ThinClient T510 | VIA Eden X2 | 1 | w środku karta CF i zainstalowany Windows 7 Embedded Standard (do pracy jako klient zdalnego pulpitu w zupełności wystarcza) |
