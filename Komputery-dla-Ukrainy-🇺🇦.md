@@ -13,6 +13,7 @@ Poniżej tabela pokazuje, co dokładnie mamy do oddania (będzie aktualizowana w
 ## Lista komputerów
 
 Szczegóły odnośnie stanu technicznego:
+- poza wprost opisanymi brakami, **ten sprzęt jest w pełni sprawny**
 - brak dysków twardych - należy dołożyć i poinstalować systemy we własnym zakresie
 - brak napędów DVD, a jeśli są, to nie działają lub ledwo działają
 - zasilacze wszędzie są i działają, najczęściej oryginalne
@@ -21,16 +22,16 @@ Szczegóły odnośnie stanu technicznego:
 
 | Typ     | Model   | CPU           | GB RAM | Komentarze |
 | ------- | ------- | ------------- | ------ | ---------- |
-| laptop  | Dell Inspiron 1545 | Pentium T4400 | 3 | urwany port LAN (Wifi działa), DVD działa ledwo |
+| laptop  | Dell Inspiron 1545 | Pentium T4400 | 3 | urwany port LAN (ale Wifi działa), DVD działa ledwo |
 |  | HP Compaq 8510p | Core 2 Duo T7700 | 2/4 | widoczne intensywne zużycie, DVD działa ledwo |
 |  | Intel Classmate PC | Atom N450 | 2 |  |
-| cienki klient | Asus Eee Box B202 | Atom N270 | 1 | brak klapki od baterii |
+| cienki klient | Asus Eee Box B202 | Atom N270 | 1 | brak klapki od dysku, trzeba podkleić taśmą itp. |
 |  | Dell OptiPlex FX160 | Atom 230 | 1 |  |
-|  | HP ThinClient T510 | VIA Eden X2 | 1 | w środku karta CF i zainstalowany Windows 7 Embedded (do pracy jako klient zdalnego pulpitu w zupełności wystarcza) |
+|  | HP ThinClient T510 | VIA Eden X2 | 1 | w środku karta CF i zainstalowany Windows 7 Embedded Standard (do pracy jako klient zdalnego pulpitu w zupełności wystarcza) |
 |  | HP ThinClient T5740 | Atom N280 | 1 | |
 |  | HP ThinClient T5740e | Atom N280 | 1 |  |
 | desktop | Dell OptiPlex 780 | Core 2 Duo E8400 | 4 |  |
 |  | Dell OptiPlex 7010 | Core i3-3220 | 4 | brak napędu DVD |
-|  | Dell OptiPlex 9010 | Core i7-3770 | 16 | brak napędu DVD, lekko uszkodzony port LAN (problem pojawia się po 2-3 tygodniach ciągłego uruchomienia, odłączenie zasilania na weekend załatwia sprawę) |
+|  | Dell OptiPlex 9010 | Core i7-3770 | 16 | brak napędu DVD, defekt portu LAN (problem pojawia się po 2-3 tygodniach ciągłego uruchomienia, całkowite odłączenie zasilania na weekend załatwia sprawę - reboot niestety nie wystarcy) |
 | składak | Asus P8H67-M PRO Rev3.0 | Core i5-2405S | brak | obudowa Chieftec CS-03B-B z dedykowanym zasilaczem 300W, dużo miejsca w środku |
 | NAS | QNAP TS-410 | ARM Marvell 6281 | 256 MB |  |
