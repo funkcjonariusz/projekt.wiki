@@ -1,7 +1,7 @@
 W obliczu tragedii na Ukrainie, w [Payload.pl](https://payload.pl/) pomagamy w każdy sposób, w jaki umiemy i możemy:
 - finansowo
 - udostępniając prywatne znajomości
-- przyłączając się do [presji na Rosję](https://payload.pl/pomoc-dla-ukrainy/)
+- przyłączając się do próby wywołania [presji ekonomicznej na Rosję](https://payload.pl/pomoc-dla-ukrainy/)
 
 Wiemy że uchodźcom, jak i instytucjom pomocowym brakuje właściwie wszystkiego, dlatego odłączyliśmy kilkanaście komputerów od naszego środowiska testowego i chętnie przekażemy je dla takich instytucji.
 
