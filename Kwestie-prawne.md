@@ -14,6 +14,12 @@ Poza tym, eksfiltracja danych może być półlegalna ("śliska" i trudna do pos
 - reprezentujesz podmiot uprawniony do działania w trybie art. 220 § 3 Kodeksu postępowania karnego, ale podejmujesz takie działania na własną rękę (wówczas, zależnie od szczegółowych okoliczności, może być mowa "zaledwie" o przewinieniu dyscyplinarnym - np. [art. 132 Ustawy o Policji](https://sip.lex.pl/akty-prawne/dzu-dziennik-ustaw/policja-16793593/art-132))
 - jesteś osobą posiadającą immunitet materialny lub formalny (pamiętaj aby dokładnie zapoznać się z ograniczeniami tego immunitetu, w szczególności formalnego)
 
+## Prawidłowy schemat postępowania
+
+Aby Twoje działania były w największym możliwym stopniu zgodne z prawem, postępuj wg poniższego schematu:
+
+<img src="https://payload.pl/wp-content/uploads/2022/05/diagram-kpk.png">
+
 ## Co jeśli zostanę złapany na gorącym uczynku?
 
 Funkcjonariusz (Drive Badger) - zrób wszystko to, co jesteś w stanie, aby **albo wyłączyć komputer, albo odłączyć od niego dysk USB**. Nie zapomnij też zapoznać się z pełną [procedurą awaryjną](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Procedura-awaryjna) na wypadek nieprzewidzianych okoliczności.
