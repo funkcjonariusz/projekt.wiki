@@ -4,7 +4,7 @@
 - dodany artykuł [Cayman National: studium przypadku eksfiltracji infrastruktury Hyper-V](https://github.com/funkcjonariusz/instrukcje/wiki/Cayman-National-%E2%80%93-studium-przypadku-eksfiltracji-infrastruktury-Hyper%E2%80%93V)
 - w artykule [Kwestie prawne](Kwestie-prawne) dodany diagram pokazujący prawidłowy sposób [przygotowania ataku](https://github.com/funkcjonariusz/instrukcje/wiki/Planowanie-eksfiltracji-danych-z-wielkiej-firmy) od strony prawnej, wskazujący numery artykułów poszczególnych ustaw, przydatne na poszczególnych etapach realizacji
 - rozbudowana strona główna
-- całkowicie przebudowane górne menu
+- całkowicie przebudowany system nawigacji (całkiem nowe górne menu, przebudowane menu mobilne, zlikwidowany indeks artykułów na dole strony)
 
 
 ## Marzec 2022
