@@ -16,8 +16,8 @@ Oprócz nich, koniecznie przejrzyj też [instrukcje w języku angielskim](https:
 
 W instrukcjach możesz spotkać się z dwoma nazwami produktów:
 
-- [Drive Badger](https://github.com/drivebadger/drivebadger/wiki) - polski odpowiednik to po prostu Funkcjonariusz
-- [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) - polski odpowiednik to [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Funkcjonariusz-Mobilny)
+- [Drive Badger](https://drivebadger.com/frequently-asked-questions.html) - polski odpowiednik to po prostu Funkcjonariusz
+- [Mobile Badger](https://drivebadger.com/mobile-badger.html) - polski odpowiednik to [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Funkcjonariusz-Mobilny)
 
 ## Po co mi Funkcjonariusz, skoro mogę zrobić to ręcznie albo prostym skryptem?
 
