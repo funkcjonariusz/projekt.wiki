@@ -22,6 +22,9 @@ Aby Twoje działania były w największym możliwym stopniu zgodne z prawem, pos
 
 ## Co jeśli zostanę złapany na gorącym uczynku?
 
-Funkcjonariusz (Drive Badger) - zrób wszystko to, co jesteś w stanie, aby **albo wyłączyć komputer, albo odłączyć od niego dysk USB**. Nie zapomnij też zapoznać się z pełną [procedurą awaryjną](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Procedura-awaryjna) na wypadek nieprzewidzianych okoliczności.
+Nawet jeśli wszystkie Twoje działania są w pełni legalne, nie oznacza to, że możesz ujawnić swoje plany, a w szczególności to, co dotychczas udało Ci się zrealizować. Przykładem może być dział zajmujący się bezpieczeństwem IT w korporacji, podzielony na zespoły Red (ofensywny) i Blue (defensywny), próbujące nawzajem sabotować swoje działania, aby możliwie najbardziej efektywnie znajdować luki w systemie bezpieczeństwa firmy.
 
-[Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Funkcjonariusz-Mobilny) (Mobile Badger) - w tym trybie, **karta pamięci i dysk docelowy nie są szyfrowane**, więc zrób wszystko to, co jesteś w stanie, aby **zniszczyć jedno i drugie**.
+Dlatego też, abstrahując od samej legalności Twoich planów i działań, mogą zajść okoliczności, w których będziesz chciał zapobiec ujawnieniu tego, co dotychczas udało Ci się zrealizować. Optymalny sposób działania jest tu zależy od użytego narzędzia:
+
+- Funkcjonariusz (Drive Badger) - zrób wszystko to, co jesteś w stanie, aby **albo wyłączyć komputer, albo odłączyć od niego dysk USB**. Nie zapomnij też zapoznać się z pełną [procedurą awaryjną](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Procedura-awaryjna) na wypadek nieprzewidzianych okoliczności.
+- [Funkcjonariusz Mobilny](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Funkcjonariusz-Mobilny) (Mobile Badger) - w tym trybie, **karta pamięci i dysk docelowy nie są szyfrowane**, więc zrób wszystko to, co jesteś w stanie, aby **zniszczyć jedno i drugie**.
