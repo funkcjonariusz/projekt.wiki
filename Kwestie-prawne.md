@@ -22,7 +22,7 @@ Aby Twoje działania były w największym możliwym stopniu zgodne z prawem, pos
 
 ## Co jeśli zostanę złapany na gorącym uczynku?
 
-Nawet jeśli wszystkie Twoje działania są w pełni legalne, nie oznacza to, że możesz ujawnić swoje plany, a w szczególności to, co dotychczas udało Ci się zrealizować. Przykładem może być dział zajmujący się bezpieczeństwem IT w korporacji, podzielony na zespoły Red (ofensywny) i Blue (defensywny), próbujące nawzajem sabotować swoje działania, aby możliwie najbardziej efektywnie znajdować luki w systemie bezpieczeństwa firmy.
+Nawet jeśli wszystkie Twoje działania są w pełni legalne, nie oznacza to, że możesz ujawnić swoje plany, a w szczególności to, co dotychczas udało Ci się zrealizować. Przykładem może być dział zajmujący się bezpieczeństwem IT w korporacji, [podzielony na zespoły Red (ofensywny) i Blue (defensywny)](https://beitadmin.pl/blue-team-vs-red-team/), próbujące nawzajem sabotować swoje działania, aby możliwie najbardziej efektywnie znajdować luki w systemie bezpieczeństwa firmy.
 
 Dlatego też, abstrahując od samej legalności Twoich planów i działań, mogą zajść okoliczności, w których będziesz chciał zapobiec ujawnieniu tego, co dotychczas udało Ci się zrealizować. Optymalny sposób działania jest tu zależy od użytego narzędzia:
 
