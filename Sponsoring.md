@@ -20,15 +20,15 @@ Jeśli nie możesz lub nie chcesz przekazywać pieniędzy, możesz przekazywać 
 
 #### Przede wszystkim potrzebuję...
 
-Jednym z moich priorytetów jest znajdywanie i opisywanie sposobów obchodzenia wbudowanych zabezpieczeń w poszczególnych modelach komputerów. Właśnie w tym celu poszukuję (również na zasadzie wypożyczenia, wynajmu itp.) następujących komputerów:
+Jednym z moich priorytetów jest znajdywanie i opisywanie sposobów obchodzenia wbudowanych zabezpieczeń w poszczególnych modelach komputerów. Właśnie w tym celu poszukuję (**również na zasadzie wypożyczenia, wynajmu** itp.) następujących komputerów:
 
 - [Microsoft Surface Pro X for Business](https://www.microsoft.com/en-us/surface/business/surface-pro-x)
 - [Lenovo ThinkCentre M75q Gen 2](https://www.lenovo.com/pl/pl/desktops/thinkcentre/m-series-tiny/ThinkCentre-M75q-Gen-2/p/11TC1MTM7G2)
-- dowolnego sprzętu Apple z [procesorem M1](https://support.apple.com/en-us/HT211814) (Macbooka albo Maca Mini)
+- dowolnego sprzętu Apple z [procesorami M1](https://support.apple.com/en-us/HT211814) i [M2](https://www.tomsguide.com/face-off/apple-m2-vs-m1) (Macbooka albo Maca Mini)
 
 #### Inny sprzęt
 
-Chętnie przyjmę w zasadzie każdy model laptopa poza [tymi z tej listy](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Komputery-testowe). W szczególności wszystkie modele **Acer, Asus, Lenovo, Panasonic, Samsung, Sony Vaio i Toshiba**. 
+Chętnie przyjmę w zasadzie każdy model laptopa poza [tymi z tej listy](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Komputery-testowe). W szczególności wszystkie modele **Alienware, Panasonic, Samsung, Sony Vaio i Toshiba**. 
 
 Sprzęt nie musi być nowy i może nosić wyraźne oznaki użytkowania, byle jako tako działał. Zasilacze, pamięć RAM i twarde dyski również nie są wymagane.
 
