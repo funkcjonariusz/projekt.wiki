@@ -1,3 +1,8 @@
+## Czerwiec 2022
+
+- dodana strona [Problemy ze sprzętem (Asus)](https://github.com/funkcjonariusz/funkcjonariusz/wiki/Problemy-ze-sprzetem-(Asus))
+
+
 ## Maj 2022
 
 - dodany artykuł [Jak zdobyć plan budynku?](https://github.com/funkcjonariusz/instrukcje/wiki/Jak-zdobyc-plan-budynku%3F)
